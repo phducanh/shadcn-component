@@ -24,3 +24,9 @@ dist-ssr
 *.sw?
 
 storybook-static
+
+# Playwright - test artifacts (không commit)
+playwright-report/
+test-results/
+# Snapshot baselines NÊN được commit (bỏ comment nếu muốn ignore)
+# tests/**/*-snapshots/
