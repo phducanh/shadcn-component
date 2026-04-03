@@ -1,0 +1,2900 @@
+{
+  "generated_at": "2026-04-03",
+  "source_reference_file": "docs/ai/shadcn-components-reference.json",
+  "purpose": "AI-friendly shadcn/ui component API corpus with official descriptions and locally extracted props.",
+  "components": [
+    {
+      "name": "Form",
+      "slug": "form",
+      "category": "form-input",
+      "description": "Building forms with React Hook Form and Zod validation.",
+      "docs_url": "https://ui.shadcn.com/docs/components/form",
+      "local_file": null,
+      "local_status": "missing",
+      "exports": []
+    },
+    {
+      "name": "Field",
+      "slug": "field",
+      "category": "form-input",
+      "description": "Field component for form inputs with labels and error messages.",
+      "docs_url": "https://ui.shadcn.com/docs/components/field",
+      "local_file": "src/components/ui/field.tsx",
+      "local_status": "present",
+      "exports": [
+        {
+          "export_name": "FieldSet",
+          "props_signature": "{ className, ...props }: React.ComponentProps<\"fieldset\">",
+          "props_type": "React.ComponentProps<\"fieldset\">",
+          "defaults": []
+        },
+        {
+          "export_name": "FieldLegend",
+          "props_signature": "{\n  className,\n  variant = \"legend\",\n  ...props\n}: React.ComponentProps<\"legend\"> & { variant?: \"legend\" | \"label\" }",
+          "props_type": "React.ComponentProps<\"legend\"> & { variant?: \"legend\" | \"label\" }",
+          "defaults": [
+            {
+              "name": "variant",
+              "default": "\"legend\""
+            }
+          ]
+        },
+        {
+          "export_name": "FieldGroup",
+          "props_signature": "{ className, ...props }: React.ComponentProps<\"div\">",
+          "props_type": "React.ComponentProps<\"div\">",
+          "defaults": []
+        },
+        {
+          "export_name": "Field",
+          "props_signature": "{\n  className,\n  orientation = \"vertical\",\n  ...props\n}: React.ComponentProps<\"div\"> & VariantProps<typeof fieldVariants>",
+          "props_type": "React.ComponentProps<\"div\"> & VariantProps<typeof fieldVariants>",
+          "defaults": [
+            {
+              "name": "orientation",
+              "default": "\"vertical\""
+            }
+          ]
+        },
+        {
+          "export_name": "FieldContent",
+          "props_signature": "{ className, ...props }: React.ComponentProps<\"div\">",
+          "props_type": "React.ComponentProps<\"div\">",
+          "defaults": []
+        },
+        {
+          "export_name": "FieldLabel",
+          "props_signature": "{\n  className,\n  ...props\n}: React.ComponentProps<typeof Label>",
+          "props_type": "React.ComponentProps<typeof Label>",
+          "defaults": []
+        },
+        {
+          "export_name": "FieldTitle",
+          "props_signature": "{ className, ...props }: React.ComponentProps<\"div\">",
+          "props_type": "React.ComponentProps<\"div\">",
+          "defaults": []
+        },
+        {
+          "export_name": "FieldDescription",
+          "props_signature": "{ className, ...props }: React.ComponentProps<\"p\">",
+          "props_type": "React.ComponentProps<\"p\">",
+          "defaults": []
+        },
+        {
+          "export_name": "FieldSeparator",
+          "props_signature": "{\n  children,\n  className,\n  ...props\n}: React.ComponentProps<\"div\"> & {\n  children?: React.ReactNode\n}",
+          "props_type": "React.ComponentProps<\"div\"> & {\n  children?: React.ReactNode\n}",
+          "defaults": []
+        },
+        {
+          "export_name": "FieldError",
+          "props_signature": "{\n  className,\n  children,\n  errors,\n  ...props\n}: React.ComponentProps<\"div\"> & {\n  errors?: Array<{ message?: string } | undefined>\n}",
+          "props_type": "React.ComponentProps<\"div\"> & {\n  errors?: Array<{ message?: string } | undefined>\n}",
+          "defaults": []
+        }
+      ]
+    },
+    {
+      "name": "Button",
+      "slug": "button",
+      "category": "form-input",
+      "description": "Button component with multiple variants.",
+      "docs_url": "https://ui.shadcn.com/docs/components/button",
+      "local_file": "src/components/ui/button.tsx",
+      "local_status": "present",
+      "exports": [
+        {
+          "export_name": "Button",
+          "props_signature": "{\n  className,\n  variant = \"default\",\n  size = \"default\",\n  asChild = false,\n  ...props\n}: React.ComponentProps<\"button\"> &\n  VariantProps<typeof buttonVariants> & {\n    asChild?: boolean\n  }",
+          "props_type": "React.ComponentProps<\"button\"> &\n  VariantProps<typeof buttonVariants> & {\n    asChild?: boolean\n  }",
+          "defaults": [
+            {
+              "name": "variant",
+              "default": "\"default\""
+            },
+            {
+              "name": "size",
+              "default": "\"default\""
+            },
+            {
+              "name": "asChild",
+              "default": "false"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Button Group",
+      "slug": "button-group",
+      "category": "form-input",
+      "description": "Group multiple buttons together.",
+      "docs_url": "https://ui.shadcn.com/docs/components/button-group",
+      "local_file": "src/components/ui/button-group.tsx",
+      "local_status": "present",
+      "exports": [
+        {
+          "export_name": "ButtonGroup",
+          "props_signature": "{\n  className,\n  orientation,\n  ...props\n}: React.ComponentProps<\"div\"> & VariantProps<typeof buttonGroupVariants>",
+          "props_type": "React.ComponentProps<\"div\"> & VariantProps<typeof buttonGroupVariants>",
+          "defaults": []
+        },
+        {
+          "export_name": "ButtonGroupText",
+          "props_signature": "{\n  className,\n  asChild = false,\n  ...props\n}: React.ComponentProps<\"div\"> & {\n  asChild?: boolean\n}",
+          "props_type": "React.ComponentProps<\"div\"> & {\n  asChild?: boolean\n}",
+          "defaults": [
+            {
+              "name": "asChild",
+              "default": "false"
+            }
+          ]
+        },
+        {
+          "export_name": "ButtonGroupSeparator",
+          "props_signature": "{\n  className,\n  orientation = \"vertical\",\n  ...props\n}: React.ComponentProps<typeof Separator>",
+          "props_type": "React.ComponentProps<typeof Separator>",
+          "defaults": [
+            {
+              "name": "orientation",
+              "default": "\"vertical\""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Input",
+      "slug": "input",
+      "category": "form-input",
+      "description": "Text input component.",
+      "docs_url": "https://ui.shadcn.com/docs/components/input",
+      "local_file": "src/components/ui/input.tsx",
+      "local_status": "present",
+      "exports": [
+        {
+          "export_name": "Input",
+          "props_signature": "{ className, type, ...props }: React.ComponentProps<\"input\">",
+          "props_type": "React.ComponentProps<\"input\">",
+          "defaults": []
+        }
+      ]
+    },
+    {
+      "name": "Input Group",
+      "slug": "input-group",
+      "category": "form-input",
+      "description": "Input component with prefix and suffix addons.",
+      "docs_url": "https://ui.shadcn.com/docs/components/input-group",
+      "local_file": "src/components/ui/input-group.tsx",
+      "local_status": "present",
+      "exports": [
+        {
+          "export_name": "InputGroup",
+          "props_signature": "{ className, ...props }: React.ComponentProps<\"div\">",
+          "props_type": "React.ComponentProps<\"div\">",
+          "defaults": []
+        },
+        {
+          "export_name": "InputGroupAddon",
+          "props_signature": "{\n  className,\n  align = \"inline-start\",\n  ...props\n}: React.ComponentProps<\"div\"> & VariantProps<typeof inputGroupAddonVariants>",
+          "props_type": "React.ComponentProps<\"div\"> & VariantProps<typeof inputGroupAddonVariants>",
+          "defaults": [
+            {
+              "name": "align",
+              "default": "\"inline-start\""
+            }
+          ]
+        },
+        {
+          "export_name": "InputGroupButton",
+          "props_signature": "{\n  className,\n  type = \"button\",\n  variant = \"ghost\",\n  size = \"xs\",\n  ...props\n}: Omit<React.ComponentProps<typeof Button>, \"size\"> &\n  VariantProps<typeof inputGroupButtonVariants>",
+          "props_type": "Omit<React.ComponentProps<typeof Button>, \"size\"> &\n  VariantProps<typeof inputGroupButtonVariants>",
+          "defaults": [
+            {
+              "name": "type",
+              "default": "\"button\""
+            },
+            {
+              "name": "variant",
+              "default": "\"ghost\""
+            },
+            {
+              "name": "size",
+              "default": "\"xs\""
+            }
+          ]
+        },
+        {
+          "export_name": "InputGroupText",
+          "props_signature": "{ className, ...props }: React.ComponentProps<\"span\">",
+          "props_type": "React.ComponentProps<\"span\">",
+          "defaults": []
+        },
+        {
+          "export_name": "InputGroupInput",
+          "props_signature": "{\n  className,\n  ...props\n}: React.ComponentProps<\"input\">",
+          "props_type": "React.ComponentProps<\"input\">",
+          "defaults": []
+        },
+        {
+          "export_name": "InputGroupTextarea",
+          "props_signature": "{\n  className,\n  ...props\n}: React.ComponentProps<\"textarea\">",
+          "props_type": "React.ComponentProps<\"textarea\">",
+          "defaults": []
+        }
+      ]
+    },
+    {
+      "name": "Input OTP",
+      "slug": "input-otp",
+      "category": "form-input",
+      "description": "One-time password input component.",
+      "docs_url": "https://ui.shadcn.com/docs/components/input-otp",
+      "local_file": "src/components/ui/input-otp.tsx",
+      "local_status": "present",
+      "exports": [
+        {
+          "export_name": "InputOTP",
+          "props_signature": "{\n  className,\n  containerClassName,\n  ...props\n}: React.ComponentProps<typeof OTPInput> & {\n  containerClassName?: string\n}",
+          "props_type": "React.ComponentProps<typeof OTPInput> & {\n  containerClassName?: string\n}",
+          "defaults": []
+        },
+        {
+          "export_name": "InputOTPGroup",
+          "props_signature": "{ className, ...props }: React.ComponentProps<\"div\">",
+          "props_type": "React.ComponentProps<\"div\">",
+          "defaults": []
+        },
+        {
+          "export_name": "InputOTPSlot",
+          "props_signature": "{\n  index,\n  className,\n  ...props\n}: React.ComponentProps<\"div\"> & {\n  index: number\n}",
+          "props_type": "React.ComponentProps<\"div\"> & {\n  index: number\n}",
+          "defaults": []
+        },
+        {
+          "export_name": "InputOTPSeparator",
+          "props_signature": "{ ...props }: React.ComponentProps<\"div\">",
+          "props_type": "React.ComponentProps<\"div\">",
+          "defaults": []
+        }
+      ]
+    },
+    {
+      "name": "Textarea",
+      "slug": "textarea",
+      "category": "form-input",
+      "description": "Multi-line text input component.",
+      "docs_url": "https://ui.shadcn.com/docs/components/textarea",
+      "local_file": "src/components/ui/textarea.tsx",
+      "local_status": "present",
+      "exports": [
+        {
+          "export_name": "Textarea",
+          "props_signature": "{ className, ...props }: React.ComponentProps<\"textarea\">",
+          "props_type": "React.ComponentProps<\"textarea\">",
+          "defaults": []
+        }
+      ]
+    },
+    {
+      "name": "Checkbox",
+      "slug": "checkbox",
+      "category": "form-input",
+      "description": "Checkbox input component.",
+      "docs_url": "https://ui.shadcn.com/docs/components/checkbox",
+      "local_file": "src/components/ui/checkbox.tsx",
+      "local_status": "present",
+      "exports": [
+        {
+          "export_name": "Checkbox",
+          "props_signature": "{\n  className,\n  ...props\n}: React.ComponentProps<typeof CheckboxPrimitive.Root>",
+          "props_type": "React.ComponentProps<typeof CheckboxPrimitive.Root>",
+          "defaults": []
+        }
+      ]
+    },
+    {
+      "name": "Radio Group",
+      "slug": "radio-group",
+      "category": "form-input",
+      "description": "Radio button group component.",
+      "docs_url": "https://ui.shadcn.com/docs/components/radio-group",
+      "local_file": "src/components/ui/radio-group.tsx",
+      "local_status": "present",
+      "exports": [
+        {
+          "export_name": "RadioGroup",
+          "props_signature": "{\n  className,\n  ...props\n}: React.ComponentProps<typeof RadioGroupPrimitive.Root>",
+          "props_type": "React.ComponentProps<typeof RadioGroupPrimitive.Root>",
+          "defaults": []
+        },
+        {
+          "export_name": "RadioGroupItem",
+          "props_signature": "{\n  className,\n  ...props\n}: React.ComponentProps<typeof RadioGroupPrimitive.Item>",
+          "props_type": "React.ComponentProps<typeof RadioGroupPrimitive.Item>",
+          "defaults": []
+        }
+      ]
+    },
+    {
+      "name": "Select",
+      "slug": "select",
+      "category": "form-input",
+      "description": "Select dropdown component.",
+      "docs_url": "https://ui.shadcn.com/docs/components/select",
+      "local_file": "src/components/ui/select.tsx",
+      "local_status": "present",
+      "exports": [
+        {
+          "export_name": "Select",
+          "props_signature": "{\n  ...props\n}: React.ComponentProps<typeof SelectPrimitive.Root>",
+          "props_type": "React.ComponentProps<typeof SelectPrimitive.Root>",
+          "defaults": []
+        },
+        {
+          "export_name": "SelectGroup",
+          "props_signature": "{\n  className,\n  ...props\n}: React.ComponentProps<typeof SelectPrimitive.Group>",
+          "props_type": "React.ComponentProps<typeof SelectPrimitive.Group>",
+          "defaults": []
+        },
+        {
+          "export_name": "SelectValue",
+          "props_signature": "{\n  ...props\n}: React.ComponentProps<typeof SelectPrimitive.Value>",
+          "props_type": "React.ComponentProps<typeof SelectPrimitive.Value>",
+          "defaults": []
+        },
+        {
+          "export_name": "SelectTrigger",
+          "props_signature": "{\n  className,\n  size = \"default\",\n  children,\n  ...props\n}: React.ComponentProps<typeof SelectPrimitive.Trigger> & {\n  size?: \"sm\" | \"default\"\n}",
+          "props_type": "React.ComponentProps<typeof SelectPrimitive.Trigger> & {\n  size?: \"sm\" | \"default\"\n}",
+          "defaults": [
+            {
+              "name": "size",
+              "default": "\"default\""
+            }
+          ]
+        },
+        {
+          "export_name": "SelectContent",
+          "props_signature": "{\n  className,\n  children,\n  position = \"item-aligned\",\n  align = \"center\",\n  ...props\n}: React.ComponentProps<typeof SelectPrimitive.Content>",
+          "props_type": "React.ComponentProps<typeof SelectPrimitive.Content>",
+          "defaults": [
+            {
+              "name": "position",
+              "default": "\"item-aligned\""
+            },
+            {
+              "name": "align",
+              "default": "\"center\""
+            }
+          ]
+        },
+        {
+          "export_name": "SelectLabel",
+          "props_signature": "{\n  className,\n  ...props\n}: React.ComponentProps<typeof SelectPrimitive.Label>",
+          "props_type": "React.ComponentProps<typeof SelectPrimitive.Label>",
+          "defaults": []
+        },
+        {
+          "export_name": "SelectItem",
+          "props_signature": "{\n  className,\n  children,\n  ...props\n}: React.ComponentProps<typeof SelectPrimitive.Item>",
+          "props_type": "React.ComponentProps<typeof SelectPrimitive.Item>",
+          "defaults": []
+        },
+        {
+          "export_name": "SelectSeparator",
+          "props_signature": "{\n  className,\n  ...props\n}: React.ComponentProps<typeof SelectPrimitive.Separator>",
+          "props_type": "React.ComponentProps<typeof SelectPrimitive.Separator>",
+          "defaults": []
+        },
+        {
+          "export_name": "SelectScrollUpButton",
+          "props_signature": "{\n  className,\n  ...props\n}: React.ComponentProps<typeof SelectPrimitive.ScrollUpButton>",
+          "props_type": "React.ComponentProps<typeof SelectPrimitive.ScrollUpButton>",
+          "defaults": []
+        },
+        {
+          "export_name": "SelectScrollDownButton",
+          "props_signature": "{\n  className,\n  ...props\n}: React.ComponentProps<typeof SelectPrimitive.ScrollDownButton>",
+          "props_type": "React.ComponentProps<typeof SelectPrimitive.ScrollDownButton>",
+          "defaults": []
+        }
+      ]
+    },
+    {
+      "name": "Native Select",
+      "slug": "native-select",
+      "category": "form-input",
+      "description": "Native select component.",
+      "docs_url": "https://ui.shadcn.com/docs/components/native-select",
+      "local_file": "src/components/ui/native-select.tsx",
+      "local_status": "present",
+      "exports": [
+        {
+          "export_name": "NativeSelect",
+          "props_signature": "{\n  className,\n  size = \"default\",\n  ...props\n}: NativeSelectProps",
+          "props_type": "NativeSelectProps",
+          "defaults": [
+            {
+              "name": "size",
+              "default": "\"default\""
+            }
+          ]
+        },
+        {
+          "export_name": "NativeSelectOption",
+          "props_signature": "{ ...props }: React.ComponentProps<\"option\">",
+          "props_type": "React.ComponentProps<\"option\">",
+          "defaults": []
+        },
+        {
+          "export_name": "NativeSelectOptGroup",
+          "props_signature": "{\n  className,\n  ...props\n}: React.ComponentProps<\"optgroup\">",
+          "props_type": "React.ComponentProps<\"optgroup\">",
+          "defaults": []
+        }
+      ]
+    },
+    {
+      "name": "Switch",
+      "slug": "switch",
+      "category": "form-input",
+      "description": "Toggle switch component.",
+      "docs_url": "https://ui.shadcn.com/docs/components/switch",
+      "local_file": "src/components/ui/switch.tsx",
+      "local_status": "present",
+      "exports": [
+        {
+          "export_name": "Switch",
+          "props_signature": "{\n  className,\n  size = \"default\",\n  ...props\n}: React.ComponentProps<typeof SwitchPrimitive.Root> & {\n  size?: \"sm\" | \"default\"\n}",
+          "props_type": "React.ComponentProps<typeof SwitchPrimitive.Root> & {\n  size?: \"sm\" | \"default\"\n}",
+          "defaults": [
+            {
+              "name": "size",
+              "default": "\"default\""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Slider",
+      "slug": "slider",
+      "category": "form-input",
+      "description": "Slider input component.",
+      "docs_url": "https://ui.shadcn.com/docs/components/slider",
+      "local_file": "src/components/ui/slider.tsx",
+      "local_status": "present",
+      "exports": [
+        {
+          "export_name": "Slider",
+          "props_signature": "{\n  className,\n  defaultValue,\n  value,\n  min = 0,\n  max = 100,\n  ...props\n}: React.ComponentProps<typeof SliderPrimitive.Root>",
+          "props_type": "React.ComponentProps<typeof SliderPrimitive.Root>",
+          "defaults": [
+            {
+              "name": "min",
+              "default": "0"
+            },
+            {
+              "name": "max",
+              "default": "100"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Calendar",
+      "slug": "calendar",
+      "category": "form-input",
+      "description": "Calendar component for date selection.",
+      "docs_url": "https://ui.shadcn.com/docs/components/calendar",
+      "local_file": "src/components/ui/calendar.tsx",
+      "local_status": "present",
+      "exports": [
+        {
+          "export_name": "Calendar",
+          "props_signature": "{\n  className,\n  classNames,\n  showOutsideDays = true,\n  captionLayout = \"label\",\n  buttonVariant = \"ghost\",\n  locale,\n  formatters,\n  components,\n  ...props\n}: React.ComponentProps<typeof DayPicker> & {\n  buttonVariant?: React.ComponentProps<typeof Button>[\"variant\"]\n}",
+          "props_type": "React.ComponentProps<typeof DayPicker> & {\n  buttonVariant?: React.ComponentProps<typeof Button>[\"variant\"]\n}",
+          "defaults": [
+            {
+              "name": "showOutsideDays",
+              "default": "true"
+            },
+            {
+              "name": "captionLayout",
+              "default": "\"label\""
+            },
+            {
+              "name": "buttonVariant",
+              "default": "\"ghost\""
+            }
+          ]
+        },
+        {
+          "export_name": "CalendarDayButton",
+          "props_signature": "{\n  className,\n  day,\n  modifiers,\n  locale,\n  ...props\n}: React.ComponentProps<typeof DayButton> & { locale?: Partial<Locale> }",
+          "props_type": "React.ComponentProps<typeof DayButton> & { locale?: Partial<Locale> }",
+          "defaults": []
+        }
+      ]
+    },
+    {
+      "name": "Date Picker",
+      "slug": "date-picker",
+      "category": "form-input",
+      "description": "Date picker component combining input and calendar.",
+      "docs_url": "https://ui.shadcn.com/docs/components/date-picker",
+      "local_file": null,
+      "local_status": "missing",
+      "exports": []
+    },
+    {
+      "name": "Combobox",
+      "slug": "combobox",
+      "category": "form-input",
+      "description": "Searchable select component with autocomplete.",
+      "docs_url": "https://ui.shadcn.com/docs/components/combobox",
+      "local_file": "src/components/ui/combobox.tsx",
+      "local_status": "present",
+      "exports": [
+        {
+          "export_name": "ComboboxValue",
+          "props_signature": "{ ...props }: ComboboxPrimitive.Value.Props",
+          "props_type": "ComboboxPrimitive.Value.Props",
+          "defaults": []
+        },
+        {
+          "export_name": "ComboboxTrigger",
+          "props_signature": "{\n  className,\n  children,\n  ...props\n}: ComboboxPrimitive.Trigger.Props",
+          "props_type": "ComboboxPrimitive.Trigger.Props",
+          "defaults": []
+        },
+        {
+          "export_name": "ComboboxInput",
+          "props_signature": "{\n  className,\n  children,\n  disabled = false,\n  showTrigger = true,\n  showClear = false,\n  ...props\n}: ComboboxPrimitive.Input.Props & {\n  showTrigger?: boolean\n  showClear?: boolean\n}",
+          "props_type": "ComboboxPrimitive.Input.Props & {\n  showTrigger?: boolean\n  showClear?: boolean\n}",
+          "defaults": [
+            {
+              "name": "disabled",
+              "default": "false"
+            },
+            {
+              "name": "showTrigger",
+              "default": "true"
+            },
+            {
+              "name": "showClear",
+              "default": "false"
+            }
+          ]
+        },
+        {
+          "export_name": "ComboboxContent",
+          "props_signature": "{\n  className,\n  side = \"bottom\",\n  sideOffset = 6,\n  align = \"start\",\n  alignOffset = 0,\n  anchor,\n  ...props\n}: ComboboxPrimitive.Popup.Props &\n  Pick<\n    ComboboxPrimitive.Positioner.Props,\n    \"side\" | \"align\" | \"sideOffset\" | \"alignOffset\" | \"anchor\"\n  >",
+          "props_type": "ComboboxPrimitive.Popup.Props &\n  Pick<\n    ComboboxPrimitive.Positioner.Props,\n    \"side\" | \"align\" | \"sideOffset\" | \"alignOffset\" | \"anchor\"\n  >",
+          "defaults": [
+            {
+              "name": "side",
+              "default": "\"bottom\""
+            },
+            {
+              "name": "sideOffset",
+              "default": "6"
+            },
+            {
+              "name": "align",
+              "default": "\"start\""
+            },
+            {
+              "name": "alignOffset",
+              "default": "0"
+            }
+          ]
+        },
+        {
+          "export_name": "ComboboxList",
+          "props_signature": "{ className, ...props }: ComboboxPrimitive.List.Props",
+          "props_type": "ComboboxPrimitive.List.Props",
+          "defaults": []
+        },
+        {
+          "export_name": "ComboboxItem",
+          "props_signature": "{\n  className,\n  children,\n  ...props\n}: ComboboxPrimitive.Item.Props",
+          "props_type": "ComboboxPrimitive.Item.Props",
+          "defaults": []
+        },
+        {
+          "export_name": "ComboboxGroup",
+          "props_signature": "{ className, ...props }: ComboboxPrimitive.Group.Props",
+          "props_type": "ComboboxPrimitive.Group.Props",
+          "defaults": []
+        },
+        {
+          "export_name": "ComboboxLabel",
+          "props_signature": "{\n  className,\n  ...props\n}: ComboboxPrimitive.GroupLabel.Props",
+          "props_type": "ComboboxPrimitive.GroupLabel.Props",
+          "defaults": []
+        },
+        {
+          "export_name": "ComboboxCollection",
+          "props_signature": "{ ...props }: ComboboxPrimitive.Collection.Props",
+          "props_type": "ComboboxPrimitive.Collection.Props",
+          "defaults": []
+        },
+        {
+          "export_name": "ComboboxEmpty",
+          "props_signature": "{ className, ...props }: ComboboxPrimitive.Empty.Props",
+          "props_type": "ComboboxPrimitive.Empty.Props",
+          "defaults": []
+        },
+        {
+          "export_name": "ComboboxSeparator",
+          "props_signature": "{\n  className,\n  ...props\n}: ComboboxPrimitive.Separator.Props",
+          "props_type": "ComboboxPrimitive.Separator.Props",
+          "defaults": []
+        },
+        {
+          "export_name": "ComboboxChips",
+          "props_signature": "{\n  className,\n  ...props\n}: React.ComponentPropsWithRef<typeof ComboboxPrimitive.Chips> &\n  ComboboxPrimitive.Chips.Props",
+          "props_type": "React.ComponentPropsWithRef<typeof ComboboxPrimitive.Chips> &\n  ComboboxPrimitive.Chips.Props",
+          "defaults": []
+        },
+        {
+          "export_name": "ComboboxChip",
+          "props_signature": "{\n  className,\n  children,\n  showRemove = true,\n  ...props\n}: ComboboxPrimitive.Chip.Props & {\n  showRemove?: boolean\n}",
+          "props_type": "ComboboxPrimitive.Chip.Props & {\n  showRemove?: boolean\n}",
+          "defaults": [
+            {
+              "name": "showRemove",
+              "default": "true"
+            }
+          ]
+        },
+        {
+          "export_name": "ComboboxChipsInput",
+          "props_signature": "{\n  className,\n  ...props\n}: ComboboxPrimitive.Input.Props",
+          "props_type": "ComboboxPrimitive.Input.Props",
+          "defaults": []
+        }
+      ]
+    },
+    {
+      "name": "Label",
+      "slug": "label",
+      "category": "form-input",
+      "description": "Form label component.",
+      "docs_url": "https://ui.shadcn.com/docs/components/label",
+      "local_file": "src/components/ui/label.tsx",
+      "local_status": "present",
+      "exports": [
+        {
+          "export_name": "Label",
+          "props_signature": "{\n  className,\n  ...props\n}: React.ComponentProps<typeof LabelPrimitive.Root>",
+          "props_type": "React.ComponentProps<typeof LabelPrimitive.Root>",
+          "defaults": []
+        }
+      ]
+    },
+    {
+      "name": "Accordion",
+      "slug": "accordion",
+      "category": "layout-navigation",
+      "description": "Collapsible accordion component.",
+      "docs_url": "https://ui.shadcn.com/docs/components/accordion",
+      "local_file": "src/components/ui/accordion.tsx",
+      "local_status": "present",
+      "exports": [
+        {
+          "export_name": "Accordion",
+          "props_signature": "{\n  className,\n  ...props\n}: React.ComponentProps<typeof AccordionPrimitive.Root>",
+          "props_type": "React.ComponentProps<typeof AccordionPrimitive.Root>",
+          "defaults": []
+        },
+        {
+          "export_name": "AccordionItem",
+          "props_signature": "{\n  className,\n  ...props\n}: React.ComponentProps<typeof AccordionPrimitive.Item>",
+          "props_type": "React.ComponentProps<typeof AccordionPrimitive.Item>",
+          "defaults": []
+        },
+        {
+          "export_name": "AccordionTrigger",
+          "props_signature": "{\n  className,\n  children,\n  ...props\n}: React.ComponentProps<typeof AccordionPrimitive.Trigger>",
+          "props_type": "React.ComponentProps<typeof AccordionPrimitive.Trigger>",
+          "defaults": []
+        },
+        {
+          "export_name": "AccordionContent",
+          "props_signature": "{\n  className,\n  children,\n  ...props\n}: React.ComponentProps<typeof AccordionPrimitive.Content>",
+          "props_type": "React.ComponentProps<typeof AccordionPrimitive.Content>",
+          "defaults": []
+        }
+      ]
+    },
+    {
+      "name": "Breadcrumb",
+      "slug": "breadcrumb",
+      "category": "layout-navigation",
+      "description": "Breadcrumb navigation component.",
+      "docs_url": "https://ui.shadcn.com/docs/components/breadcrumb",
+      "local_file": "src/components/ui/breadcrumb.tsx",
+      "local_status": "present",
+      "exports": [
+        {
+          "export_name": "Breadcrumb",
+          "props_signature": "{ className, ...props }: React.ComponentProps<\"nav\">",
+          "props_type": "React.ComponentProps<\"nav\">",
+          "defaults": []
+        },
+        {
+          "export_name": "BreadcrumbList",
+          "props_signature": "{ className, ...props }: React.ComponentProps<\"ol\">",
+          "props_type": "React.ComponentProps<\"ol\">",
+          "defaults": []
+        },
+        {
+          "export_name": "BreadcrumbItem",
+          "props_signature": "{ className, ...props }: React.ComponentProps<\"li\">",
+          "props_type": "React.ComponentProps<\"li\">",
+          "defaults": []
+        },
+        {
+          "export_name": "BreadcrumbLink",
+          "props_signature": "{\n  asChild,\n  className,\n  ...props\n}: React.ComponentProps<\"a\"> & {\n  asChild?: boolean\n}",
+          "props_type": "React.ComponentProps<\"a\"> & {\n  asChild?: boolean\n}",
+          "defaults": []
+        },
+        {
+          "export_name": "BreadcrumbPage",
+          "props_signature": "{ className, ...props }: React.ComponentProps<\"span\">",
+          "props_type": "React.ComponentProps<\"span\">",
+          "defaults": []
+        },
+        {
+          "export_name": "BreadcrumbSeparator",
+          "props_signature": "{\n  children,\n  className,\n  ...props\n}: React.ComponentProps<\"li\">",
+          "props_type": "React.ComponentProps<\"li\">",
+          "defaults": []
+        },
+        {
+          "export_name": "BreadcrumbEllipsis",
+          "props_signature": "{\n  className,\n  ...props\n}: React.ComponentProps<\"span\">",
+          "props_type": "React.ComponentProps<\"span\">",
+          "defaults": []
+        }
+      ]
+    },
+    {
+      "name": "Navigation Menu",
+      "slug": "navigation-menu",
+      "category": "layout-navigation",
+      "description": "Accessible navigation menu with dropdowns.",
+      "docs_url": "https://ui.shadcn.com/docs/components/navigation-menu",
+      "local_file": "src/components/ui/navigation-menu.tsx",
+      "local_status": "present",
+      "exports": [
+        {
+          "export_name": "NavigationMenu",
+          "props_signature": "{\n  className,\n  children,\n  viewport = true,\n  ...props\n}: React.ComponentProps<typeof NavigationMenuPrimitive.Root> & {\n  viewport?: boolean\n}",
+          "props_type": "React.ComponentProps<typeof NavigationMenuPrimitive.Root> & {\n  viewport?: boolean\n}",
+          "defaults": [
+            {
+              "name": "viewport",
+              "default": "true"
+            }
+          ]
+        },
+        {
+          "export_name": "NavigationMenuList",
+          "props_signature": "{\n  className,\n  ...props\n}: React.ComponentProps<typeof NavigationMenuPrimitive.List>",
+          "props_type": "React.ComponentProps<typeof NavigationMenuPrimitive.List>",
+          "defaults": []
+        },
+        {
+          "export_name": "NavigationMenuItem",
+          "props_signature": "{\n  className,\n  ...props\n}: React.ComponentProps<typeof NavigationMenuPrimitive.Item>",
+          "props_type": "React.ComponentProps<typeof NavigationMenuPrimitive.Item>",
+          "defaults": []
+        },
+        {
+          "export_name": "NavigationMenuTrigger",
+          "props_signature": "{\n  className,\n  children,\n  ...props\n}: React.ComponentProps<typeof NavigationMenuPrimitive.Trigger>",
+          "props_type": "React.ComponentProps<typeof NavigationMenuPrimitive.Trigger>",
+          "defaults": []
+        },
+        {
+          "export_name": "NavigationMenuContent",
+          "props_signature": "{\n  className,\n  ...props\n}: React.ComponentProps<typeof NavigationMenuPrimitive.Content>",
+          "props_type": "React.ComponentProps<typeof NavigationMenuPrimitive.Content>",
+          "defaults": []
+        },
+        {
+          "export_name": "NavigationMenuViewport",
+          "props_signature": "{\n  className,\n  ...props\n}: React.ComponentProps<typeof NavigationMenuPrimitive.Viewport>",
+          "props_type": "React.ComponentProps<typeof NavigationMenuPrimitive.Viewport>",
+          "defaults": []
+        },
+        {
+          "export_name": "NavigationMenuLink",
+          "props_signature": "{\n  className,\n  ...props\n}: React.ComponentProps<typeof NavigationMenuPrimitive.Link>",
+          "props_type": "React.ComponentProps<typeof NavigationMenuPrimitive.Link>",
+          "defaults": []
+        },
+        {
+          "export_name": "NavigationMenuIndicator",
+          "props_signature": "{\n  className,\n  ...props\n}: React.ComponentProps<typeof NavigationMenuPrimitive.Indicator>",
+          "props_type": "React.ComponentProps<typeof NavigationMenuPrimitive.Indicator>",
+          "defaults": []
+        }
+      ]
+    },
+    {
+      "name": "Sidebar",
+      "slug": "sidebar",
+      "category": "layout-navigation",
+      "description": "Collapsible sidebar component for app layouts.",
+      "docs_url": "https://ui.shadcn.com/docs/components/sidebar",
+      "local_file": "src/components/ui/sidebar.tsx",
+      "local_status": "present",
+      "exports": [
+        {
+          "export_name": "SidebarProvider",
+          "props_signature": "{\n  defaultOpen = true,\n  open: openProp,\n  onOpenChange: setOpenProp,\n  className,\n  style,\n  children,\n  ...props\n}: React.ComponentProps<\"div\"> & {\n  defaultOpen?: boolean\n  open?: boolean\n  onOpenChange?: (open: boolean) => void\n}",
+          "props_type": "React.ComponentProps<\"div\"> & {\n  defaultOpen?: boolean\n  open?: boolean\n  onOpenChange?: (open: boolean) => void\n}",
+          "defaults": [
+            {
+              "name": "defaultOpen",
+              "default": "true"
+            }
+          ]
+        },
+        {
+          "export_name": "Sidebar",
+          "props_signature": "{\n  side = \"left\",\n  variant = \"sidebar\",\n  collapsible = \"offcanvas\",\n  className,\n  children,\n  dir,\n  ...props\n}: React.ComponentProps<\"div\"> & {\n  side?: \"left\" | \"right\"\n  variant?: \"sidebar\" | \"floating\" | \"inset\"\n  collapsible?: \"offcanvas\" | \"icon\" | \"none\"\n}",
+          "props_type": "React.ComponentProps<\"div\"> & {\n  side?: \"left\" | \"right\"\n  variant?: \"sidebar\" | \"floating\" | \"inset\"\n  collapsible?: \"offcanvas\" | \"icon\" | \"none\"\n}",
+          "defaults": [
+            {
+              "name": "side",
+              "default": "\"left\""
+            },
+            {
+              "name": "variant",
+              "default": "\"sidebar\""
+            },
+            {
+              "name": "collapsible",
+              "default": "\"offcanvas\""
+            }
+          ]
+        },
+        {
+          "export_name": "SidebarTrigger",
+          "props_signature": "{\n  className,\n  onClick,\n  ...props\n}: React.ComponentProps<typeof Button>",
+          "props_type": "React.ComponentProps<typeof Button>",
+          "defaults": []
+        },
+        {
+          "export_name": "SidebarRail",
+          "props_signature": "{ className, ...props }: React.ComponentProps<\"button\">",
+          "props_type": "React.ComponentProps<\"button\">",
+          "defaults": []
+        },
+        {
+          "export_name": "SidebarInset",
+          "props_signature": "{ className, ...props }: React.ComponentProps<\"main\">",
+          "props_type": "React.ComponentProps<\"main\">",
+          "defaults": []
+        },
+        {
+          "export_name": "SidebarInput",
+          "props_signature": "{\n  className,\n  ...props\n}: React.ComponentProps<typeof Input>",
+          "props_type": "React.ComponentProps<typeof Input>",
+          "defaults": []
+        },
+        {
+          "export_name": "SidebarHeader",
+          "props_signature": "{ className, ...props }: React.ComponentProps<\"div\">",
+          "props_type": "React.ComponentProps<\"div\">",
+          "defaults": []
+        },
+        {
+          "export_name": "SidebarFooter",
+          "props_signature": "{ className, ...props }: React.ComponentProps<\"div\">",
+          "props_type": "React.ComponentProps<\"div\">",
+          "defaults": []
+        },
+        {
+          "export_name": "SidebarSeparator",
+          "props_signature": "{\n  className,\n  ...props\n}: React.ComponentProps<typeof Separator>",
+          "props_type": "React.ComponentProps<typeof Separator>",
+          "defaults": []
+        },
+        {
+          "export_name": "SidebarContent",
+          "props_signature": "{ className, ...props }: React.ComponentProps<\"div\">",
+          "props_type": "React.ComponentProps<\"div\">",
+          "defaults": []
+        },
+        {
+          "export_name": "SidebarGroup",
+          "props_signature": "{ className, ...props }: React.ComponentProps<\"div\">",
+          "props_type": "React.ComponentProps<\"div\">",
+          "defaults": []
+        },
+        {
+          "export_name": "SidebarGroupLabel",
+          "props_signature": "{\n  className,\n  asChild = false,\n  ...props\n}: React.ComponentProps<\"div\"> & { asChild?: boolean }",
+          "props_type": "React.ComponentProps<\"div\"> & { asChild?: boolean }",
+          "defaults": [
+            {
+              "name": "asChild",
+              "default": "false"
+            }
+          ]
+        },
+        {
+          "export_name": "SidebarGroupAction",
+          "props_signature": "{\n  className,\n  asChild = false,\n  ...props\n}: React.ComponentProps<\"button\"> & { asChild?: boolean }",
+          "props_type": "React.ComponentProps<\"button\"> & { asChild?: boolean }",
+          "defaults": [
+            {
+              "name": "asChild",
+              "default": "false"
+            }
+          ]
+        },
+        {
+          "export_name": "SidebarGroupContent",
+          "props_signature": "{\n  className,\n  ...props\n}: React.ComponentProps<\"div\">",
+          "props_type": "React.ComponentProps<\"div\">",
+          "defaults": []
+        },
+        {
+          "export_name": "SidebarMenu",
+          "props_signature": "{ className, ...props }: React.ComponentProps<\"ul\">",
+          "props_type": "React.ComponentProps<\"ul\">",
+          "defaults": []
+        },
+        {
+          "export_name": "SidebarMenuItem",
+          "props_signature": "{ className, ...props }: React.ComponentProps<\"li\">",
+          "props_type": "React.ComponentProps<\"li\">",
+          "defaults": []
+        },
+        {
+          "export_name": "SidebarMenuButton",
+          "props_signature": "{\n  asChild = false,\n  isActive = false,\n  variant = \"default\",\n  size = \"default\",\n  tooltip,\n  className,\n  ...props\n}: React.ComponentProps<\"button\"> & {\n  asChild?: boolean\n  isActive?: boolean\n  tooltip?: string | React.ComponentProps<typeof TooltipContent>\n} & VariantProps<typeof sidebarMenuButtonVariants>",
+          "props_type": "React.ComponentProps<\"button\"> & {\n  asChild?: boolean\n  isActive?: boolean\n  tooltip?: string | React.ComponentProps<typeof TooltipContent>\n} & VariantProps<typeof sidebarMenuButtonVariants>",
+          "defaults": [
+            {
+              "name": "asChild",
+              "default": "false"
+            },
+            {
+              "name": "isActive",
+              "default": "false"
+            },
+            {
+              "name": "variant",
+              "default": "\"default\""
+            },
+            {
+              "name": "size",
+              "default": "\"default\""
+            }
+          ]
+        },
+        {
+          "export_name": "SidebarMenuAction",
+          "props_signature": "{\n  className,\n  asChild = false,\n  showOnHover = false,\n  ...props\n}: React.ComponentProps<\"button\"> & {\n  asChild?: boolean\n  showOnHover?: boolean\n}",
+          "props_type": "React.ComponentProps<\"button\"> & {\n  asChild?: boolean\n  showOnHover?: boolean\n}",
+          "defaults": [
+            {
+              "name": "asChild",
+              "default": "false"
+            },
+            {
+              "name": "showOnHover",
+              "default": "false"
+            }
+          ]
+        },
+        {
+          "export_name": "SidebarMenuBadge",
+          "props_signature": "{\n  className,\n  ...props\n}: React.ComponentProps<\"div\">",
+          "props_type": "React.ComponentProps<\"div\">",
+          "defaults": []
+        },
+        {
+          "export_name": "SidebarMenuSkeleton",
+          "props_signature": "{\n  className,\n  showIcon = false,\n  ...props\n}: React.ComponentProps<\"div\"> & {\n  showIcon?: boolean\n}",
+          "props_type": "React.ComponentProps<\"div\"> & {\n  showIcon?: boolean\n}",
+          "defaults": [
+            {
+              "name": "showIcon",
+              "default": "false"
+            }
+          ]
+        },
+        {
+          "export_name": "SidebarMenuSub",
+          "props_signature": "{ className, ...props }: React.ComponentProps<\"ul\">",
+          "props_type": "React.ComponentProps<\"ul\">",
+          "defaults": []
+        },
+        {
+          "export_name": "SidebarMenuSubItem",
+          "props_signature": "{\n  className,\n  ...props\n}: React.ComponentProps<\"li\">",
+          "props_type": "React.ComponentProps<\"li\">",
+          "defaults": []
+        },
+        {
+          "export_name": "SidebarMenuSubButton",
+          "props_signature": "{\n  asChild = false,\n  size = \"md\",\n  isActive = false,\n  className,\n  ...props\n}: React.ComponentProps<\"a\"> & {\n  asChild?: boolean\n  size?: \"sm\" | \"md\"\n  isActive?: boolean\n}",
+          "props_type": "React.ComponentProps<\"a\"> & {\n  asChild?: boolean\n  size?: \"sm\" | \"md\"\n  isActive?: boolean\n}",
+          "defaults": [
+            {
+              "name": "asChild",
+              "default": "false"
+            },
+            {
+              "name": "size",
+              "default": "\"md\""
+            },
+            {
+              "name": "isActive",
+              "default": "false"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Tabs",
+      "slug": "tabs",
+      "category": "layout-navigation",
+      "description": "Tabbed interface component.",
+      "docs_url": "https://ui.shadcn.com/docs/components/tabs",
+      "local_file": "src/components/ui/tabs.tsx",
+      "local_status": "present",
+      "exports": [
+        {
+          "export_name": "Tabs",
+          "props_signature": "{\n  className,\n  orientation = \"horizontal\",\n  ...props\n}: React.ComponentProps<typeof TabsPrimitive.Root>",
+          "props_type": "React.ComponentProps<typeof TabsPrimitive.Root>",
+          "defaults": [
+            {
+              "name": "orientation",
+              "default": "\"horizontal\""
+            }
+          ]
+        },
+        {
+          "export_name": "TabsList",
+          "props_signature": "{\n  className,\n  variant = \"default\",\n  ...props\n}: React.ComponentProps<typeof TabsPrimitive.List> &\n  VariantProps<typeof tabsListVariants>",
+          "props_type": "React.ComponentProps<typeof TabsPrimitive.List> &\n  VariantProps<typeof tabsListVariants>",
+          "defaults": [
+            {
+              "name": "variant",
+              "default": "\"default\""
+            }
+          ]
+        },
+        {
+          "export_name": "TabsTrigger",
+          "props_signature": "{\n  className,\n  ...props\n}: React.ComponentProps<typeof TabsPrimitive.Trigger>",
+          "props_type": "React.ComponentProps<typeof TabsPrimitive.Trigger>",
+          "defaults": []
+        },
+        {
+          "export_name": "TabsContent",
+          "props_signature": "{\n  className,\n  ...props\n}: React.ComponentProps<typeof TabsPrimitive.Content>",
+          "props_type": "React.ComponentProps<typeof TabsPrimitive.Content>",
+          "defaults": []
+        }
+      ]
+    },
+    {
+      "name": "Separator",
+      "slug": "separator",
+      "category": "layout-navigation",
+      "description": "Visual divider between content sections.",
+      "docs_url": "https://ui.shadcn.com/docs/components/separator",
+      "local_file": "src/components/ui/separator.tsx",
+      "local_status": "present",
+      "exports": [
+        {
+          "export_name": "Separator",
+          "props_signature": "{\n  className,\n  orientation = \"horizontal\",\n  decorative = true,\n  ...props\n}: React.ComponentProps<typeof SeparatorPrimitive.Root>",
+          "props_type": "React.ComponentProps<typeof SeparatorPrimitive.Root>",
+          "defaults": [
+            {
+              "name": "orientation",
+              "default": "\"horizontal\""
+            },
+            {
+              "name": "decorative",
+              "default": "true"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Scroll Area",
+      "slug": "scroll-area",
+      "category": "layout-navigation",
+      "description": "Custom scrollable area with styled scrollbars.",
+      "docs_url": "https://ui.shadcn.com/docs/components/scroll-area",
+      "local_file": "src/components/ui/scroll-area.tsx",
+      "local_status": "present",
+      "exports": [
+        {
+          "export_name": "ScrollArea",
+          "props_signature": "{\n  className,\n  children,\n  ...props\n}: React.ComponentProps<typeof ScrollAreaPrimitive.Root>",
+          "props_type": "React.ComponentProps<typeof ScrollAreaPrimitive.Root>",
+          "defaults": []
+        },
+        {
+          "export_name": "ScrollBar",
+          "props_signature": "{\n  className,\n  orientation = \"vertical\",\n  ...props\n}: React.ComponentProps<typeof ScrollAreaPrimitive.ScrollAreaScrollbar>",
+          "props_type": "React.ComponentProps<typeof ScrollAreaPrimitive.ScrollAreaScrollbar>",
+          "defaults": [
+            {
+              "name": "orientation",
+              "default": "\"vertical\""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Resizable",
+      "slug": "resizable",
+      "category": "layout-navigation",
+      "description": "Resizable panel layout component.",
+      "docs_url": "https://ui.shadcn.com/docs/components/resizable",
+      "local_file": "src/components/ui/resizable.tsx",
+      "local_status": "present",
+      "exports": [
+        {
+          "export_name": "ResizablePanelGroup",
+          "props_signature": "{\n  className,\n  ...props\n}: ResizablePrimitive.GroupProps",
+          "props_type": "ResizablePrimitive.GroupProps",
+          "defaults": []
+        },
+        {
+          "export_name": "ResizablePanel",
+          "props_signature": "{ ...props }: ResizablePrimitive.PanelProps",
+          "props_type": "ResizablePrimitive.PanelProps",
+          "defaults": []
+        },
+        {
+          "export_name": "ResizableHandle",
+          "props_signature": "{\n  withHandle,\n  className,\n  ...props\n}: ResizablePrimitive.SeparatorProps & {\n  withHandle?: boolean\n}",
+          "props_type": "ResizablePrimitive.SeparatorProps & {\n  withHandle?: boolean\n}",
+          "defaults": []
+        }
+      ]
+    },
+    {
+      "name": "Pagination",
+      "slug": "pagination",
+      "category": "layout-navigation",
+      "description": "Pagination component for lists and tables.",
+      "docs_url": "https://ui.shadcn.com/docs/components/pagination",
+      "local_file": "src/components/ui/pagination.tsx",
+      "local_status": "present",
+      "exports": [
+        {
+          "export_name": "Pagination",
+          "props_signature": "{ className, ...props }: React.ComponentProps<\"nav\">",
+          "props_type": "React.ComponentProps<\"nav\">",
+          "defaults": []
+        },
+        {
+          "export_name": "PaginationContent",
+          "props_signature": "{\n  className,\n  ...props\n}: React.ComponentProps<\"ul\">",
+          "props_type": "React.ComponentProps<\"ul\">",
+          "defaults": []
+        },
+        {
+          "export_name": "PaginationItem",
+          "props_signature": "{ ...props }: React.ComponentProps<\"li\">",
+          "props_type": "React.ComponentProps<\"li\">",
+          "defaults": []
+        },
+        {
+          "export_name": "PaginationLink",
+          "props_signature": "{\n  className,\n  isActive,\n  size = \"icon\",\n  ...props\n}: PaginationLinkProps",
+          "props_type": "PaginationLinkProps",
+          "defaults": [
+            {
+              "name": "size",
+              "default": "\"icon\""
+            }
+          ]
+        },
+        {
+          "export_name": "PaginationPrevious",
+          "props_signature": "{\n  className,\n  text = \"Previous\",\n  ...props\n}: React.ComponentProps<typeof PaginationLink> & { text?: string }",
+          "props_type": "React.ComponentProps<typeof PaginationLink> & { text?: string }",
+          "defaults": [
+            {
+              "name": "text",
+              "default": "\"Previous\""
+            }
+          ]
+        },
+        {
+          "export_name": "PaginationNext",
+          "props_signature": "{\n  className,\n  text = \"Next\",\n  ...props\n}: React.ComponentProps<typeof PaginationLink> & { text?: string }",
+          "props_type": "React.ComponentProps<typeof PaginationLink> & { text?: string }",
+          "defaults": [
+            {
+              "name": "text",
+              "default": "\"Next\""
+            }
+          ]
+        },
+        {
+          "export_name": "PaginationEllipsis",
+          "props_signature": "{\n  className,\n  ...props\n}: React.ComponentProps<\"span\">",
+          "props_type": "React.ComponentProps<\"span\">",
+          "defaults": []
+        }
+      ]
+    },
+    {
+      "name": "Dialog",
+      "slug": "dialog",
+      "category": "overlays-menus",
+      "description": "Modal dialog component.",
+      "docs_url": "https://ui.shadcn.com/docs/components/dialog",
+      "local_file": "src/components/ui/dialog.tsx",
+      "local_status": "present",
+      "exports": [
+        {
+          "export_name": "Dialog",
+          "props_signature": "{\n  ...props\n}: React.ComponentProps<typeof DialogPrimitive.Root>",
+          "props_type": "React.ComponentProps<typeof DialogPrimitive.Root>",
+          "defaults": []
+        },
+        {
+          "export_name": "DialogTrigger",
+          "props_signature": "{\n  ...props\n}: React.ComponentProps<typeof DialogPrimitive.Trigger>",
+          "props_type": "React.ComponentProps<typeof DialogPrimitive.Trigger>",
+          "defaults": []
+        },
+        {
+          "export_name": "DialogPortal",
+          "props_signature": "{\n  ...props\n}: React.ComponentProps<typeof DialogPrimitive.Portal>",
+          "props_type": "React.ComponentProps<typeof DialogPrimitive.Portal>",
+          "defaults": []
+        },
+        {
+          "export_name": "DialogClose",
+          "props_signature": "{\n  ...props\n}: React.ComponentProps<typeof DialogPrimitive.Close>",
+          "props_type": "React.ComponentProps<typeof DialogPrimitive.Close>",
+          "defaults": []
+        },
+        {
+          "export_name": "DialogOverlay",
+          "props_signature": "{\n  className,\n  ...props\n}: React.ComponentProps<typeof DialogPrimitive.Overlay>",
+          "props_type": "React.ComponentProps<typeof DialogPrimitive.Overlay>",
+          "defaults": []
+        },
+        {
+          "export_name": "DialogContent",
+          "props_signature": "{\n  className,\n  children,\n  showCloseButton = true,\n  ...props\n}: React.ComponentProps<typeof DialogPrimitive.Content> & {\n  showCloseButton?: boolean\n}",
+          "props_type": "React.ComponentProps<typeof DialogPrimitive.Content> & {\n  showCloseButton?: boolean\n}",
+          "defaults": [
+            {
+              "name": "showCloseButton",
+              "default": "true"
+            }
+          ]
+        },
+        {
+          "export_name": "DialogHeader",
+          "props_signature": "{ className, ...props }: React.ComponentProps<\"div\">",
+          "props_type": "React.ComponentProps<\"div\">",
+          "defaults": []
+        },
+        {
+          "export_name": "DialogFooter",
+          "props_signature": "{\n  className,\n  showCloseButton = false,\n  children,\n  ...props\n}: React.ComponentProps<\"div\"> & {\n  showCloseButton?: boolean\n}",
+          "props_type": "React.ComponentProps<\"div\"> & {\n  showCloseButton?: boolean\n}",
+          "defaults": [
+            {
+              "name": "showCloseButton",
+              "default": "false"
+            }
+          ]
+        },
+        {
+          "export_name": "DialogTitle",
+          "props_signature": "{\n  className,\n  ...props\n}: React.ComponentProps<typeof DialogPrimitive.Title>",
+          "props_type": "React.ComponentProps<typeof DialogPrimitive.Title>",
+          "defaults": []
+        },
+        {
+          "export_name": "DialogDescription",
+          "props_signature": "{\n  className,\n  ...props\n}: React.ComponentProps<typeof DialogPrimitive.Description>",
+          "props_type": "React.ComponentProps<typeof DialogPrimitive.Description>",
+          "defaults": []
+        }
+      ]
+    },
+    {
+      "name": "Alert Dialog",
+      "slug": "alert-dialog",
+      "category": "overlays-menus",
+      "description": "Alert dialog for confirmation prompts.",
+      "docs_url": "https://ui.shadcn.com/docs/components/alert-dialog",
+      "local_file": "src/components/ui/alert-dialog.tsx",
+      "local_status": "present",
+      "exports": [
+        {
+          "export_name": "AlertDialog",
+          "props_signature": "{\n  ...props\n}: React.ComponentProps<typeof AlertDialogPrimitive.Root>",
+          "props_type": "React.ComponentProps<typeof AlertDialogPrimitive.Root>",
+          "defaults": []
+        },
+        {
+          "export_name": "AlertDialogTrigger",
+          "props_signature": "{\n  ...props\n}: React.ComponentProps<typeof AlertDialogPrimitive.Trigger>",
+          "props_type": "React.ComponentProps<typeof AlertDialogPrimitive.Trigger>",
+          "defaults": []
+        },
+        {
+          "export_name": "AlertDialogPortal",
+          "props_signature": "{\n  ...props\n}: React.ComponentProps<typeof AlertDialogPrimitive.Portal>",
+          "props_type": "React.ComponentProps<typeof AlertDialogPrimitive.Portal>",
+          "defaults": []
+        },
+        {
+          "export_name": "AlertDialogOverlay",
+          "props_signature": "{\n  className,\n  ...props\n}: React.ComponentProps<typeof AlertDialogPrimitive.Overlay>",
+          "props_type": "React.ComponentProps<typeof AlertDialogPrimitive.Overlay>",
+          "defaults": []
+        },
+        {
+          "export_name": "AlertDialogContent",
+          "props_signature": "{\n  className,\n  size = \"default\",\n  ...props\n}: React.ComponentProps<typeof AlertDialogPrimitive.Content> & {\n  size?: \"default\" | \"sm\"\n}",
+          "props_type": "React.ComponentProps<typeof AlertDialogPrimitive.Content> & {\n  size?: \"default\" | \"sm\"\n}",
+          "defaults": [
+            {
+              "name": "size",
+              "default": "\"default\""
+            }
+          ]
+        },
+        {
+          "export_name": "AlertDialogHeader",
+          "props_signature": "{\n  className,\n  ...props\n}: React.ComponentProps<\"div\">",
+          "props_type": "React.ComponentProps<\"div\">",
+          "defaults": []
+        },
+        {
+          "export_name": "AlertDialogFooter",
+          "props_signature": "{\n  className,\n  ...props\n}: React.ComponentProps<\"div\">",
+          "props_type": "React.ComponentProps<\"div\">",
+          "defaults": []
+        },
+        {
+          "export_name": "AlertDialogMedia",
+          "props_signature": "{\n  className,\n  ...props\n}: React.ComponentProps<\"div\">",
+          "props_type": "React.ComponentProps<\"div\">",
+          "defaults": []
+        },
+        {
+          "export_name": "AlertDialogTitle",
+          "props_signature": "{\n  className,\n  ...props\n}: React.ComponentProps<typeof AlertDialogPrimitive.Title>",
+          "props_type": "React.ComponentProps<typeof AlertDialogPrimitive.Title>",
+          "defaults": []
+        },
+        {
+          "export_name": "AlertDialogDescription",
+          "props_signature": "{\n  className,\n  ...props\n}: React.ComponentProps<typeof AlertDialogPrimitive.Description>",
+          "props_type": "React.ComponentProps<typeof AlertDialogPrimitive.Description>",
+          "defaults": []
+        },
+        {
+          "export_name": "AlertDialogAction",
+          "props_signature": "{\n  className,\n  variant = \"default\",\n  size = \"default\",\n  ...props\n}: React.ComponentProps<typeof AlertDialogPrimitive.Action> &\n  Pick<React.ComponentProps<typeof Button>, \"variant\" | \"size\">",
+          "props_type": "React.ComponentProps<typeof AlertDialogPrimitive.Action> &\n  Pick<React.ComponentProps<typeof Button>, \"variant\" | \"size\">",
+          "defaults": [
+            {
+              "name": "variant",
+              "default": "\"default\""
+            },
+            {
+              "name": "size",
+              "default": "\"default\""
+            }
+          ]
+        },
+        {
+          "export_name": "AlertDialogCancel",
+          "props_signature": "{\n  className,\n  variant = \"outline\",\n  size = \"default\",\n  ...props\n}: React.ComponentProps<typeof AlertDialogPrimitive.Cancel> &\n  Pick<React.ComponentProps<typeof Button>, \"variant\" | \"size\">",
+          "props_type": "React.ComponentProps<typeof AlertDialogPrimitive.Cancel> &\n  Pick<React.ComponentProps<typeof Button>, \"variant\" | \"size\">",
+          "defaults": [
+            {
+              "name": "variant",
+              "default": "\"outline\""
+            },
+            {
+              "name": "size",
+              "default": "\"default\""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Sheet",
+      "slug": "sheet",
+      "category": "overlays-menus",
+      "description": "Slide-out panel component (drawer).",
+      "docs_url": "https://ui.shadcn.com/docs/components/sheet",
+      "local_file": "src/components/ui/sheet.tsx",
+      "local_status": "present",
+      "exports": [
+        {
+          "export_name": "Sheet",
+          "props_signature": "{ ...props }: React.ComponentProps<typeof SheetPrimitive.Root>",
+          "props_type": "React.ComponentProps<typeof SheetPrimitive.Root>",
+          "defaults": []
+        },
+        {
+          "export_name": "SheetTrigger",
+          "props_signature": "{\n  ...props\n}: React.ComponentProps<typeof SheetPrimitive.Trigger>",
+          "props_type": "React.ComponentProps<typeof SheetPrimitive.Trigger>",
+          "defaults": []
+        },
+        {
+          "export_name": "SheetClose",
+          "props_signature": "{\n  ...props\n}: React.ComponentProps<typeof SheetPrimitive.Close>",
+          "props_type": "React.ComponentProps<typeof SheetPrimitive.Close>",
+          "defaults": []
+        },
+        {
+          "export_name": "SheetContent",
+          "props_signature": "{\n  className,\n  children,\n  side = \"right\",\n  showCloseButton = true,\n  ...props\n}: React.ComponentProps<typeof SheetPrimitive.Content> & {\n  side?: \"top\" | \"right\" | \"bottom\" | \"left\"\n  showCloseButton?: boolean\n}",
+          "props_type": "React.ComponentProps<typeof SheetPrimitive.Content> & {\n  side?: \"top\" | \"right\" | \"bottom\" | \"left\"\n  showCloseButton?: boolean\n}",
+          "defaults": [
+            {
+              "name": "side",
+              "default": "\"right\""
+            },
+            {
+              "name": "showCloseButton",
+              "default": "true"
+            }
+          ]
+        },
+        {
+          "export_name": "SheetHeader",
+          "props_signature": "{ className, ...props }: React.ComponentProps<\"div\">",
+          "props_type": "React.ComponentProps<\"div\">",
+          "defaults": []
+        },
+        {
+          "export_name": "SheetFooter",
+          "props_signature": "{ className, ...props }: React.ComponentProps<\"div\">",
+          "props_type": "React.ComponentProps<\"div\">",
+          "defaults": []
+        },
+        {
+          "export_name": "SheetTitle",
+          "props_signature": "{\n  className,\n  ...props\n}: React.ComponentProps<typeof SheetPrimitive.Title>",
+          "props_type": "React.ComponentProps<typeof SheetPrimitive.Title>",
+          "defaults": []
+        },
+        {
+          "export_name": "SheetDescription",
+          "props_signature": "{\n  className,\n  ...props\n}: React.ComponentProps<typeof SheetPrimitive.Description>",
+          "props_type": "React.ComponentProps<typeof SheetPrimitive.Description>",
+          "defaults": []
+        }
+      ]
+    },
+    {
+      "name": "Drawer",
+      "slug": "drawer",
+      "category": "overlays-menus",
+      "description": "Mobile-friendly drawer component using Vaul.",
+      "docs_url": "https://ui.shadcn.com/docs/components/drawer",
+      "local_file": "src/components/ui/drawer.tsx",
+      "local_status": "present",
+      "exports": [
+        {
+          "export_name": "Drawer",
+          "props_signature": "{\n  ...props\n}: React.ComponentProps<typeof DrawerPrimitive.Root>",
+          "props_type": "React.ComponentProps<typeof DrawerPrimitive.Root>",
+          "defaults": []
+        },
+        {
+          "export_name": "DrawerTrigger",
+          "props_signature": "{\n  ...props\n}: React.ComponentProps<typeof DrawerPrimitive.Trigger>",
+          "props_type": "React.ComponentProps<typeof DrawerPrimitive.Trigger>",
+          "defaults": []
+        },
+        {
+          "export_name": "DrawerPortal",
+          "props_signature": "{\n  ...props\n}: React.ComponentProps<typeof DrawerPrimitive.Portal>",
+          "props_type": "React.ComponentProps<typeof DrawerPrimitive.Portal>",
+          "defaults": []
+        },
+        {
+          "export_name": "DrawerClose",
+          "props_signature": "{\n  ...props\n}: React.ComponentProps<typeof DrawerPrimitive.Close>",
+          "props_type": "React.ComponentProps<typeof DrawerPrimitive.Close>",
+          "defaults": []
+        },
+        {
+          "export_name": "DrawerOverlay",
+          "props_signature": "{\n  className,\n  ...props\n}: React.ComponentProps<typeof DrawerPrimitive.Overlay>",
+          "props_type": "React.ComponentProps<typeof DrawerPrimitive.Overlay>",
+          "defaults": []
+        },
+        {
+          "export_name": "DrawerContent",
+          "props_signature": "{\n  className,\n  children,\n  ...props\n}: React.ComponentProps<typeof DrawerPrimitive.Content>",
+          "props_type": "React.ComponentProps<typeof DrawerPrimitive.Content>",
+          "defaults": []
+        },
+        {
+          "export_name": "DrawerHeader",
+          "props_signature": "{ className, ...props }: React.ComponentProps<\"div\">",
+          "props_type": "React.ComponentProps<\"div\">",
+          "defaults": []
+        },
+        {
+          "export_name": "DrawerFooter",
+          "props_signature": "{ className, ...props }: React.ComponentProps<\"div\">",
+          "props_type": "React.ComponentProps<\"div\">",
+          "defaults": []
+        },
+        {
+          "export_name": "DrawerTitle",
+          "props_signature": "{\n  className,\n  ...props\n}: React.ComponentProps<typeof DrawerPrimitive.Title>",
+          "props_type": "React.ComponentProps<typeof DrawerPrimitive.Title>",
+          "defaults": []
+        },
+        {
+          "export_name": "DrawerDescription",
+          "props_signature": "{\n  className,\n  ...props\n}: React.ComponentProps<typeof DrawerPrimitive.Description>",
+          "props_type": "React.ComponentProps<typeof DrawerPrimitive.Description>",
+          "defaults": []
+        }
+      ]
+    },
+    {
+      "name": "Popover",
+      "slug": "popover",
+      "category": "overlays-menus",
+      "description": "Floating popover component.",
+      "docs_url": "https://ui.shadcn.com/docs/components/popover",
+      "local_file": "src/components/ui/popover.tsx",
+      "local_status": "present",
+      "exports": [
+        {
+          "export_name": "Popover",
+          "props_signature": "{\n  ...props\n}: React.ComponentProps<typeof PopoverPrimitive.Root>",
+          "props_type": "React.ComponentProps<typeof PopoverPrimitive.Root>",
+          "defaults": []
+        },
+        {
+          "export_name": "PopoverTrigger",
+          "props_signature": "{\n  ...props\n}: React.ComponentProps<typeof PopoverPrimitive.Trigger>",
+          "props_type": "React.ComponentProps<typeof PopoverPrimitive.Trigger>",
+          "defaults": []
+        },
+        {
+          "export_name": "PopoverContent",
+          "props_signature": "{\n  className,\n  align = \"center\",\n  sideOffset = 4,\n  ...props\n}: React.ComponentProps<typeof PopoverPrimitive.Content>",
+          "props_type": "React.ComponentProps<typeof PopoverPrimitive.Content>",
+          "defaults": [
+            {
+              "name": "align",
+              "default": "\"center\""
+            },
+            {
+              "name": "sideOffset",
+              "default": "4"
+            }
+          ]
+        },
+        {
+          "export_name": "PopoverAnchor",
+          "props_signature": "{\n  ...props\n}: React.ComponentProps<typeof PopoverPrimitive.Anchor>",
+          "props_type": "React.ComponentProps<typeof PopoverPrimitive.Anchor>",
+          "defaults": []
+        },
+        {
+          "export_name": "PopoverHeader",
+          "props_signature": "{ className, ...props }: React.ComponentProps<\"div\">",
+          "props_type": "React.ComponentProps<\"div\">",
+          "defaults": []
+        },
+        {
+          "export_name": "PopoverTitle",
+          "props_signature": "{ className, ...props }: React.ComponentProps<\"h2\">",
+          "props_type": "React.ComponentProps<\"h2\">",
+          "defaults": []
+        },
+        {
+          "export_name": "PopoverDescription",
+          "props_signature": "{\n  className,\n  ...props\n}: React.ComponentProps<\"p\">",
+          "props_type": "React.ComponentProps<\"p\">",
+          "defaults": []
+        }
+      ]
+    },
+    {
+      "name": "Tooltip",
+      "slug": "tooltip",
+      "category": "overlays-menus",
+      "description": "Tooltip component for additional context.",
+      "docs_url": "https://ui.shadcn.com/docs/components/tooltip",
+      "local_file": "src/components/ui/tooltip.tsx",
+      "local_status": "present",
+      "exports": [
+        {
+          "export_name": "TooltipProvider",
+          "props_signature": "{\n  delayDuration = 0,\n  ...props\n}: React.ComponentProps<typeof TooltipPrimitive.Provider>",
+          "props_type": "React.ComponentProps<typeof TooltipPrimitive.Provider>",
+          "defaults": [
+            {
+              "name": "delayDuration",
+              "default": "0"
+            }
+          ]
+        },
+        {
+          "export_name": "Tooltip",
+          "props_signature": "{\n  ...props\n}: React.ComponentProps<typeof TooltipPrimitive.Root>",
+          "props_type": "React.ComponentProps<typeof TooltipPrimitive.Root>",
+          "defaults": []
+        },
+        {
+          "export_name": "TooltipTrigger",
+          "props_signature": "{\n  ...props\n}: React.ComponentProps<typeof TooltipPrimitive.Trigger>",
+          "props_type": "React.ComponentProps<typeof TooltipPrimitive.Trigger>",
+          "defaults": []
+        },
+        {
+          "export_name": "TooltipContent",
+          "props_signature": "{\n  className,\n  sideOffset = 0,\n  children,\n  ...props\n}: React.ComponentProps<typeof TooltipPrimitive.Content>",
+          "props_type": "React.ComponentProps<typeof TooltipPrimitive.Content>",
+          "defaults": [
+            {
+              "name": "sideOffset",
+              "default": "0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Hover Card",
+      "slug": "hover-card",
+      "category": "overlays-menus",
+      "description": "Card that appears on hover.",
+      "docs_url": "https://ui.shadcn.com/docs/components/hover-card",
+      "local_file": "src/components/ui/hover-card.tsx",
+      "local_status": "present",
+      "exports": [
+        {
+          "export_name": "HoverCard",
+          "props_signature": "{\n  ...props\n}: React.ComponentProps<typeof HoverCardPrimitive.Root>",
+          "props_type": "React.ComponentProps<typeof HoverCardPrimitive.Root>",
+          "defaults": []
+        },
+        {
+          "export_name": "HoverCardTrigger",
+          "props_signature": "{\n  ...props\n}: React.ComponentProps<typeof HoverCardPrimitive.Trigger>",
+          "props_type": "React.ComponentProps<typeof HoverCardPrimitive.Trigger>",
+          "defaults": []
+        },
+        {
+          "export_name": "HoverCardContent",
+          "props_signature": "{\n  className,\n  align = \"center\",\n  sideOffset = 4,\n  ...props\n}: React.ComponentProps<typeof HoverCardPrimitive.Content>",
+          "props_type": "React.ComponentProps<typeof HoverCardPrimitive.Content>",
+          "defaults": [
+            {
+              "name": "align",
+              "default": "\"center\""
+            },
+            {
+              "name": "sideOffset",
+              "default": "4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Context Menu",
+      "slug": "context-menu",
+      "category": "overlays-menus",
+      "description": "Right-click context menu.",
+      "docs_url": "https://ui.shadcn.com/docs/components/context-menu",
+      "local_file": "src/components/ui/context-menu.tsx",
+      "local_status": "present",
+      "exports": [
+        {
+          "export_name": "ContextMenu",
+          "props_signature": "{\n  ...props\n}: React.ComponentProps<typeof ContextMenuPrimitive.Root>",
+          "props_type": "React.ComponentProps<typeof ContextMenuPrimitive.Root>",
+          "defaults": []
+        },
+        {
+          "export_name": "ContextMenuTrigger",
+          "props_signature": "{\n  className,\n  ...props\n}: React.ComponentProps<typeof ContextMenuPrimitive.Trigger>",
+          "props_type": "React.ComponentProps<typeof ContextMenuPrimitive.Trigger>",
+          "defaults": []
+        },
+        {
+          "export_name": "ContextMenuGroup",
+          "props_signature": "{\n  ...props\n}: React.ComponentProps<typeof ContextMenuPrimitive.Group>",
+          "props_type": "React.ComponentProps<typeof ContextMenuPrimitive.Group>",
+          "defaults": []
+        },
+        {
+          "export_name": "ContextMenuPortal",
+          "props_signature": "{\n  ...props\n}: React.ComponentProps<typeof ContextMenuPrimitive.Portal>",
+          "props_type": "React.ComponentProps<typeof ContextMenuPrimitive.Portal>",
+          "defaults": []
+        },
+        {
+          "export_name": "ContextMenuSub",
+          "props_signature": "{\n  ...props\n}: React.ComponentProps<typeof ContextMenuPrimitive.Sub>",
+          "props_type": "React.ComponentProps<typeof ContextMenuPrimitive.Sub>",
+          "defaults": []
+        },
+        {
+          "export_name": "ContextMenuRadioGroup",
+          "props_signature": "{\n  ...props\n}: React.ComponentProps<typeof ContextMenuPrimitive.RadioGroup>",
+          "props_type": "React.ComponentProps<typeof ContextMenuPrimitive.RadioGroup>",
+          "defaults": []
+        },
+        {
+          "export_name": "ContextMenuContent",
+          "props_signature": "{\n  className,\n  ...props\n}: React.ComponentProps<typeof ContextMenuPrimitive.Content> & {\n  side?: \"top\" | \"right\" | \"bottom\" | \"left\"\n}",
+          "props_type": "React.ComponentProps<typeof ContextMenuPrimitive.Content> & {\n  side?: \"top\" | \"right\" | \"bottom\" | \"left\"\n}",
+          "defaults": []
+        },
+        {
+          "export_name": "ContextMenuItem",
+          "props_signature": "{\n  className,\n  inset,\n  variant = \"default\",\n  ...props\n}: React.ComponentProps<typeof ContextMenuPrimitive.Item> & {\n  inset?: boolean\n  variant?: \"default\" | \"destructive\"\n}",
+          "props_type": "React.ComponentProps<typeof ContextMenuPrimitive.Item> & {\n  inset?: boolean\n  variant?: \"default\" | \"destructive\"\n}",
+          "defaults": [
+            {
+              "name": "variant",
+              "default": "\"default\""
+            }
+          ]
+        },
+        {
+          "export_name": "ContextMenuSubTrigger",
+          "props_signature": "{\n  className,\n  inset,\n  children,\n  ...props\n}: React.ComponentProps<typeof ContextMenuPrimitive.SubTrigger> & {\n  inset?: boolean\n}",
+          "props_type": "React.ComponentProps<typeof ContextMenuPrimitive.SubTrigger> & {\n  inset?: boolean\n}",
+          "defaults": []
+        },
+        {
+          "export_name": "ContextMenuSubContent",
+          "props_signature": "{\n  className,\n  ...props\n}: React.ComponentProps<typeof ContextMenuPrimitive.SubContent>",
+          "props_type": "React.ComponentProps<typeof ContextMenuPrimitive.SubContent>",
+          "defaults": []
+        },
+        {
+          "export_name": "ContextMenuCheckboxItem",
+          "props_signature": "{\n  className,\n  children,\n  checked,\n  inset,\n  ...props\n}: React.ComponentProps<typeof ContextMenuPrimitive.CheckboxItem> & {\n  inset?: boolean\n}",
+          "props_type": "React.ComponentProps<typeof ContextMenuPrimitive.CheckboxItem> & {\n  inset?: boolean\n}",
+          "defaults": []
+        },
+        {
+          "export_name": "ContextMenuRadioItem",
+          "props_signature": "{\n  className,\n  children,\n  inset,\n  ...props\n}: React.ComponentProps<typeof ContextMenuPrimitive.RadioItem> & {\n  inset?: boolean\n}",
+          "props_type": "React.ComponentProps<typeof ContextMenuPrimitive.RadioItem> & {\n  inset?: boolean\n}",
+          "defaults": []
+        },
+        {
+          "export_name": "ContextMenuLabel",
+          "props_signature": "{\n  className,\n  inset,\n  ...props\n}: React.ComponentProps<typeof ContextMenuPrimitive.Label> & {\n  inset?: boolean\n}",
+          "props_type": "React.ComponentProps<typeof ContextMenuPrimitive.Label> & {\n  inset?: boolean\n}",
+          "defaults": []
+        },
+        {
+          "export_name": "ContextMenuSeparator",
+          "props_signature": "{\n  className,\n  ...props\n}: React.ComponentProps<typeof ContextMenuPrimitive.Separator>",
+          "props_type": "React.ComponentProps<typeof ContextMenuPrimitive.Separator>",
+          "defaults": []
+        },
+        {
+          "export_name": "ContextMenuShortcut",
+          "props_signature": "{\n  className,\n  ...props\n}: React.ComponentProps<\"span\">",
+          "props_type": "React.ComponentProps<\"span\">",
+          "defaults": []
+        }
+      ]
+    },
+    {
+      "name": "Dropdown Menu",
+      "slug": "dropdown-menu",
+      "category": "overlays-menus",
+      "description": "Dropdown menu component.",
+      "docs_url": "https://ui.shadcn.com/docs/components/dropdown-menu",
+      "local_file": "src/components/ui/dropdown-menu.tsx",
+      "local_status": "present",
+      "exports": [
+        {
+          "export_name": "DropdownMenu",
+          "props_signature": "{\n  ...props\n}: React.ComponentProps<typeof DropdownMenuPrimitive.Root>",
+          "props_type": "React.ComponentProps<typeof DropdownMenuPrimitive.Root>",
+          "defaults": []
+        },
+        {
+          "export_name": "DropdownMenuPortal",
+          "props_signature": "{\n  ...props\n}: React.ComponentProps<typeof DropdownMenuPrimitive.Portal>",
+          "props_type": "React.ComponentProps<typeof DropdownMenuPrimitive.Portal>",
+          "defaults": []
+        },
+        {
+          "export_name": "DropdownMenuTrigger",
+          "props_signature": "{\n  ...props\n}: React.ComponentProps<typeof DropdownMenuPrimitive.Trigger>",
+          "props_type": "React.ComponentProps<typeof DropdownMenuPrimitive.Trigger>",
+          "defaults": []
+        },
+        {
+          "export_name": "DropdownMenuContent",
+          "props_signature": "{\n  className,\n  align = \"start\",\n  sideOffset = 4,\n  ...props\n}: React.ComponentProps<typeof DropdownMenuPrimitive.Content>",
+          "props_type": "React.ComponentProps<typeof DropdownMenuPrimitive.Content>",
+          "defaults": [
+            {
+              "name": "align",
+              "default": "\"start\""
+            },
+            {
+              "name": "sideOffset",
+              "default": "4"
+            }
+          ]
+        },
+        {
+          "export_name": "DropdownMenuGroup",
+          "props_signature": "{\n  ...props\n}: React.ComponentProps<typeof DropdownMenuPrimitive.Group>",
+          "props_type": "React.ComponentProps<typeof DropdownMenuPrimitive.Group>",
+          "defaults": []
+        },
+        {
+          "export_name": "DropdownMenuItem",
+          "props_signature": "{\n  className,\n  inset,\n  variant = \"default\",\n  ...props\n}: React.ComponentProps<typeof DropdownMenuPrimitive.Item> & {\n  inset?: boolean\n  variant?: \"default\" | \"destructive\"\n}",
+          "props_type": "React.ComponentProps<typeof DropdownMenuPrimitive.Item> & {\n  inset?: boolean\n  variant?: \"default\" | \"destructive\"\n}",
+          "defaults": [
+            {
+              "name": "variant",
+              "default": "\"default\""
+            }
+          ]
+        },
+        {
+          "export_name": "DropdownMenuCheckboxItem",
+          "props_signature": "{\n  className,\n  children,\n  checked,\n  inset,\n  ...props\n}: React.ComponentProps<typeof DropdownMenuPrimitive.CheckboxItem> & {\n  inset?: boolean\n}",
+          "props_type": "React.ComponentProps<typeof DropdownMenuPrimitive.CheckboxItem> & {\n  inset?: boolean\n}",
+          "defaults": []
+        },
+        {
+          "export_name": "DropdownMenuRadioGroup",
+          "props_signature": "{\n  ...props\n}: React.ComponentProps<typeof DropdownMenuPrimitive.RadioGroup>",
+          "props_type": "React.ComponentProps<typeof DropdownMenuPrimitive.RadioGroup>",
+          "defaults": []
+        },
+        {
+          "export_name": "DropdownMenuRadioItem",
+          "props_signature": "{\n  className,\n  children,\n  inset,\n  ...props\n}: React.ComponentProps<typeof DropdownMenuPrimitive.RadioItem> & {\n  inset?: boolean\n}",
+          "props_type": "React.ComponentProps<typeof DropdownMenuPrimitive.RadioItem> & {\n  inset?: boolean\n}",
+          "defaults": []
+        },
+        {
+          "export_name": "DropdownMenuLabel",
+          "props_signature": "{\n  className,\n  inset,\n  ...props\n}: React.ComponentProps<typeof DropdownMenuPrimitive.Label> & {\n  inset?: boolean\n}",
+          "props_type": "React.ComponentProps<typeof DropdownMenuPrimitive.Label> & {\n  inset?: boolean\n}",
+          "defaults": []
+        },
+        {
+          "export_name": "DropdownMenuSeparator",
+          "props_signature": "{\n  className,\n  ...props\n}: React.ComponentProps<typeof DropdownMenuPrimitive.Separator>",
+          "props_type": "React.ComponentProps<typeof DropdownMenuPrimitive.Separator>",
+          "defaults": []
+        },
+        {
+          "export_name": "DropdownMenuShortcut",
+          "props_signature": "{\n  className,\n  ...props\n}: React.ComponentProps<\"span\">",
+          "props_type": "React.ComponentProps<\"span\">",
+          "defaults": []
+        },
+        {
+          "export_name": "DropdownMenuSub",
+          "props_signature": "{\n  ...props\n}: React.ComponentProps<typeof DropdownMenuPrimitive.Sub>",
+          "props_type": "React.ComponentProps<typeof DropdownMenuPrimitive.Sub>",
+          "defaults": []
+        },
+        {
+          "export_name": "DropdownMenuSubTrigger",
+          "props_signature": "{\n  className,\n  inset,\n  children,\n  ...props\n}: React.ComponentProps<typeof DropdownMenuPrimitive.SubTrigger> & {\n  inset?: boolean\n}",
+          "props_type": "React.ComponentProps<typeof DropdownMenuPrimitive.SubTrigger> & {\n  inset?: boolean\n}",
+          "defaults": []
+        },
+        {
+          "export_name": "DropdownMenuSubContent",
+          "props_signature": "{\n  className,\n  ...props\n}: React.ComponentProps<typeof DropdownMenuPrimitive.SubContent>",
+          "props_type": "React.ComponentProps<typeof DropdownMenuPrimitive.SubContent>",
+          "defaults": []
+        }
+      ]
+    },
+    {
+      "name": "Menubar",
+      "slug": "menubar",
+      "category": "overlays-menus",
+      "description": "Horizontal menubar component.",
+      "docs_url": "https://ui.shadcn.com/docs/components/menubar",
+      "local_file": "src/components/ui/menubar.tsx",
+      "local_status": "present",
+      "exports": [
+        {
+          "export_name": "Menubar",
+          "props_signature": "{\n  className,\n  ...props\n}: React.ComponentProps<typeof MenubarPrimitive.Root>",
+          "props_type": "React.ComponentProps<typeof MenubarPrimitive.Root>",
+          "defaults": []
+        },
+        {
+          "export_name": "MenubarMenu",
+          "props_signature": "{\n  ...props\n}: React.ComponentProps<typeof MenubarPrimitive.Menu>",
+          "props_type": "React.ComponentProps<typeof MenubarPrimitive.Menu>",
+          "defaults": []
+        },
+        {
+          "export_name": "MenubarGroup",
+          "props_signature": "{\n  ...props\n}: React.ComponentProps<typeof MenubarPrimitive.Group>",
+          "props_type": "React.ComponentProps<typeof MenubarPrimitive.Group>",
+          "defaults": []
+        },
+        {
+          "export_name": "MenubarPortal",
+          "props_signature": "{\n  ...props\n}: React.ComponentProps<typeof MenubarPrimitive.Portal>",
+          "props_type": "React.ComponentProps<typeof MenubarPrimitive.Portal>",
+          "defaults": []
+        },
+        {
+          "export_name": "MenubarRadioGroup",
+          "props_signature": "{\n  ...props\n}: React.ComponentProps<typeof MenubarPrimitive.RadioGroup>",
+          "props_type": "React.ComponentProps<typeof MenubarPrimitive.RadioGroup>",
+          "defaults": []
+        },
+        {
+          "export_name": "MenubarTrigger",
+          "props_signature": "{\n  className,\n  ...props\n}: React.ComponentProps<typeof MenubarPrimitive.Trigger>",
+          "props_type": "React.ComponentProps<typeof MenubarPrimitive.Trigger>",
+          "defaults": []
+        },
+        {
+          "export_name": "MenubarContent",
+          "props_signature": "{\n  className,\n  align = \"start\",\n  alignOffset = -4,\n  sideOffset = 8,\n  ...props\n}: React.ComponentProps<typeof MenubarPrimitive.Content>",
+          "props_type": "React.ComponentProps<typeof MenubarPrimitive.Content>",
+          "defaults": [
+            {
+              "name": "align",
+              "default": "\"start\""
+            },
+            {
+              "name": "alignOffset",
+              "default": "-4"
+            },
+            {
+              "name": "sideOffset",
+              "default": "8"
+            }
+          ]
+        },
+        {
+          "export_name": "MenubarItem",
+          "props_signature": "{\n  className,\n  inset,\n  variant = \"default\",\n  ...props\n}: React.ComponentProps<typeof MenubarPrimitive.Item> & {\n  inset?: boolean\n  variant?: \"default\" | \"destructive\"\n}",
+          "props_type": "React.ComponentProps<typeof MenubarPrimitive.Item> & {\n  inset?: boolean\n  variant?: \"default\" | \"destructive\"\n}",
+          "defaults": [
+            {
+              "name": "variant",
+              "default": "\"default\""
+            }
+          ]
+        },
+        {
+          "export_name": "MenubarCheckboxItem",
+          "props_signature": "{\n  className,\n  children,\n  checked,\n  inset,\n  ...props\n}: React.ComponentProps<typeof MenubarPrimitive.CheckboxItem> & {\n  inset?: boolean\n}",
+          "props_type": "React.ComponentProps<typeof MenubarPrimitive.CheckboxItem> & {\n  inset?: boolean\n}",
+          "defaults": []
+        },
+        {
+          "export_name": "MenubarRadioItem",
+          "props_signature": "{\n  className,\n  children,\n  inset,\n  ...props\n}: React.ComponentProps<typeof MenubarPrimitive.RadioItem> & {\n  inset?: boolean\n}",
+          "props_type": "React.ComponentProps<typeof MenubarPrimitive.RadioItem> & {\n  inset?: boolean\n}",
+          "defaults": []
+        },
+        {
+          "export_name": "MenubarLabel",
+          "props_signature": "{\n  className,\n  inset,\n  ...props\n}: React.ComponentProps<typeof MenubarPrimitive.Label> & {\n  inset?: boolean\n}",
+          "props_type": "React.ComponentProps<typeof MenubarPrimitive.Label> & {\n  inset?: boolean\n}",
+          "defaults": []
+        },
+        {
+          "export_name": "MenubarSeparator",
+          "props_signature": "{\n  className,\n  ...props\n}: React.ComponentProps<typeof MenubarPrimitive.Separator>",
+          "props_type": "React.ComponentProps<typeof MenubarPrimitive.Separator>",
+          "defaults": []
+        },
+        {
+          "export_name": "MenubarShortcut",
+          "props_signature": "{\n  className,\n  ...props\n}: React.ComponentProps<\"span\">",
+          "props_type": "React.ComponentProps<\"span\">",
+          "defaults": []
+        },
+        {
+          "export_name": "MenubarSub",
+          "props_signature": "{\n  ...props\n}: React.ComponentProps<typeof MenubarPrimitive.Sub>",
+          "props_type": "React.ComponentProps<typeof MenubarPrimitive.Sub>",
+          "defaults": []
+        },
+        {
+          "export_name": "MenubarSubTrigger",
+          "props_signature": "{\n  className,\n  inset,\n  children,\n  ...props\n}: React.ComponentProps<typeof MenubarPrimitive.SubTrigger> & {\n  inset?: boolean\n}",
+          "props_type": "React.ComponentProps<typeof MenubarPrimitive.SubTrigger> & {\n  inset?: boolean\n}",
+          "defaults": []
+        },
+        {
+          "export_name": "MenubarSubContent",
+          "props_signature": "{\n  className,\n  ...props\n}: React.ComponentProps<typeof MenubarPrimitive.SubContent>",
+          "props_type": "React.ComponentProps<typeof MenubarPrimitive.SubContent>",
+          "defaults": []
+        }
+      ]
+    },
+    {
+      "name": "Command",
+      "slug": "command",
+      "category": "overlays-menus",
+      "description": "Command palette component.",
+      "docs_url": "https://ui.shadcn.com/docs/components/command",
+      "local_file": "src/components/ui/command.tsx",
+      "local_status": "present",
+      "exports": [
+        {
+          "export_name": "Command",
+          "props_signature": "{\n  className,\n  ...props\n}: React.ComponentProps<typeof CommandPrimitive>",
+          "props_type": "React.ComponentProps<typeof CommandPrimitive>",
+          "defaults": []
+        },
+        {
+          "export_name": "CommandDialog",
+          "props_signature": "{\n  title = \"Command Palette\",\n  description = \"Search for a command to run...\",\n  children,\n  className,\n  showCloseButton = false,\n  ...props\n}: React.ComponentProps<typeof Dialog> & {\n  title?: string\n  description?: string\n  className?: string\n  showCloseButton?: boolean\n}",
+          "props_type": "React.ComponentProps<typeof Dialog> & {\n  title?: string\n  description?: string\n  className?: string\n  showCloseButton?: boolean\n}",
+          "defaults": [
+            {
+              "name": "title",
+              "default": "\"Command Palette\""
+            },
+            {
+              "name": "description",
+              "default": "\"Search for a command to run...\""
+            },
+            {
+              "name": "showCloseButton",
+              "default": "false"
+            }
+          ]
+        },
+        {
+          "export_name": "CommandInput",
+          "props_signature": "{\n  className,\n  ...props\n}: React.ComponentProps<typeof CommandPrimitive.Input>",
+          "props_type": "React.ComponentProps<typeof CommandPrimitive.Input>",
+          "defaults": []
+        },
+        {
+          "export_name": "CommandList",
+          "props_signature": "{\n  className,\n  ...props\n}: React.ComponentProps<typeof CommandPrimitive.List>",
+          "props_type": "React.ComponentProps<typeof CommandPrimitive.List>",
+          "defaults": []
+        },
+        {
+          "export_name": "CommandEmpty",
+          "props_signature": "{\n  className,\n  ...props\n}: React.ComponentProps<typeof CommandPrimitive.Empty>",
+          "props_type": "React.ComponentProps<typeof CommandPrimitive.Empty>",
+          "defaults": []
+        },
+        {
+          "export_name": "CommandGroup",
+          "props_signature": "{\n  className,\n  ...props\n}: React.ComponentProps<typeof CommandPrimitive.Group>",
+          "props_type": "React.ComponentProps<typeof CommandPrimitive.Group>",
+          "defaults": []
+        },
+        {
+          "export_name": "CommandSeparator",
+          "props_signature": "{\n  className,\n  ...props\n}: React.ComponentProps<typeof CommandPrimitive.Separator>",
+          "props_type": "React.ComponentProps<typeof CommandPrimitive.Separator>",
+          "defaults": []
+        },
+        {
+          "export_name": "CommandItem",
+          "props_signature": "{\n  className,\n  children,\n  ...props\n}: React.ComponentProps<typeof CommandPrimitive.Item>",
+          "props_type": "React.ComponentProps<typeof CommandPrimitive.Item>",
+          "defaults": []
+        },
+        {
+          "export_name": "CommandShortcut",
+          "props_signature": "{\n  className,\n  ...props\n}: React.ComponentProps<\"span\">",
+          "props_type": "React.ComponentProps<\"span\">",
+          "defaults": []
+        }
+      ]
+    },
+    {
+      "name": "Alert",
+      "slug": "alert",
+      "category": "feedback-status",
+      "description": "Alert component for messages and notifications.",
+      "docs_url": "https://ui.shadcn.com/docs/components/alert",
+      "local_file": "src/components/ui/alert.tsx",
+      "local_status": "present",
+      "exports": [
+        {
+          "export_name": "Alert",
+          "props_signature": "{\n  className,\n  variant,\n  ...props\n}: React.ComponentProps<\"div\"> & VariantProps<typeof alertVariants>",
+          "props_type": "React.ComponentProps<\"div\"> & VariantProps<typeof alertVariants>",
+          "defaults": []
+        },
+        {
+          "export_name": "AlertTitle",
+          "props_signature": "{ className, ...props }: React.ComponentProps<\"div\">",
+          "props_type": "React.ComponentProps<\"div\">",
+          "defaults": []
+        },
+        {
+          "export_name": "AlertDescription",
+          "props_signature": "{\n  className,\n  ...props\n}: React.ComponentProps<\"div\">",
+          "props_type": "React.ComponentProps<\"div\">",
+          "defaults": []
+        },
+        {
+          "export_name": "AlertAction",
+          "props_signature": "{ className, ...props }: React.ComponentProps<\"div\">",
+          "props_type": "React.ComponentProps<\"div\">",
+          "defaults": []
+        }
+      ]
+    },
+    {
+      "name": "Toast",
+      "slug": "toast",
+      "category": "feedback-status",
+      "description": "Toast notification component using Sonner.",
+      "docs_url": "https://ui.shadcn.com/docs/components/toast",
+      "local_file": null,
+      "local_status": "missing",
+      "exports": []
+    },
+    {
+      "name": "Sonner",
+      "slug": "sonner",
+      "category": "feedback-status",
+      "description": "Toast wrapper used in the current repo.",
+      "docs_url": "https://ui.shadcn.com/docs/components/sonner",
+      "local_file": "src/components/ui/sonner.tsx",
+      "local_status": "present",
+      "exports": []
+    },
+    {
+      "name": "Progress",
+      "slug": "progress",
+      "category": "feedback-status",
+      "description": "Progress bar component.",
+      "docs_url": "https://ui.shadcn.com/docs/components/progress",
+      "local_file": "src/components/ui/progress.tsx",
+      "local_status": "present",
+      "exports": [
+        {
+          "export_name": "Progress",
+          "props_signature": "{\n  className,\n  value,\n  ...props\n}: React.ComponentProps<typeof ProgressPrimitive.Root>",
+          "props_type": "React.ComponentProps<typeof ProgressPrimitive.Root>",
+          "defaults": []
+        }
+      ]
+    },
+    {
+      "name": "Spinner",
+      "slug": "spinner",
+      "category": "feedback-status",
+      "description": "Loading spinner component.",
+      "docs_url": "https://ui.shadcn.com/docs/components/spinner",
+      "local_file": "src/components/ui/spinner.tsx",
+      "local_status": "present",
+      "exports": [
+        {
+          "export_name": "Spinner",
+          "props_signature": "{ className, ...props }: React.ComponentProps<\"svg\">",
+          "props_type": "React.ComponentProps<\"svg\">",
+          "defaults": []
+        }
+      ]
+    },
+    {
+      "name": "Skeleton",
+      "slug": "skeleton",
+      "category": "feedback-status",
+      "description": "Skeleton loading placeholder.",
+      "docs_url": "https://ui.shadcn.com/docs/components/skeleton",
+      "local_file": "src/components/ui/skeleton.tsx",
+      "local_status": "present",
+      "exports": [
+        {
+          "export_name": "Skeleton",
+          "props_signature": "{ className, ...props }: React.ComponentProps<\"div\">",
+          "props_type": "React.ComponentProps<\"div\">",
+          "defaults": []
+        }
+      ]
+    },
+    {
+      "name": "Badge",
+      "slug": "badge",
+      "category": "feedback-status",
+      "description": "Badge component for labels and status indicators.",
+      "docs_url": "https://ui.shadcn.com/docs/components/badge",
+      "local_file": "src/components/ui/badge.tsx",
+      "local_status": "present",
+      "exports": [
+        {
+          "export_name": "Badge",
+          "props_signature": "{\n  className,\n  variant = \"default\",\n  asChild = false,\n  ...props\n}: React.ComponentProps<\"span\"> &\n  VariantProps<typeof badgeVariants> & { asChild?: boolean }",
+          "props_type": "React.ComponentProps<\"span\"> &\n  VariantProps<typeof badgeVariants> & { asChild?: boolean }",
+          "defaults": [
+            {
+              "name": "variant",
+              "default": "\"default\""
+            },
+            {
+              "name": "asChild",
+              "default": "false"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Empty",
+      "slug": "empty",
+      "category": "feedback-status",
+      "description": "Empty state component for no data scenarios.",
+      "docs_url": "https://ui.shadcn.com/docs/components/empty",
+      "local_file": "src/components/ui/empty.tsx",
+      "local_status": "present",
+      "exports": [
+        {
+          "export_name": "Empty",
+          "props_signature": "{ className, ...props }: React.ComponentProps<\"div\">",
+          "props_type": "React.ComponentProps<\"div\">",
+          "defaults": []
+        },
+        {
+          "export_name": "EmptyHeader",
+          "props_signature": "{ className, ...props }: React.ComponentProps<\"div\">",
+          "props_type": "React.ComponentProps<\"div\">",
+          "defaults": []
+        },
+        {
+          "export_name": "EmptyMedia",
+          "props_signature": "{\n  className,\n  variant = \"default\",\n  ...props\n}: React.ComponentProps<\"div\"> & VariantProps<typeof emptyMediaVariants>",
+          "props_type": "React.ComponentProps<\"div\"> & VariantProps<typeof emptyMediaVariants>",
+          "defaults": [
+            {
+              "name": "variant",
+              "default": "\"default\""
+            }
+          ]
+        },
+        {
+          "export_name": "EmptyTitle",
+          "props_signature": "{ className, ...props }: React.ComponentProps<\"div\">",
+          "props_type": "React.ComponentProps<\"div\">",
+          "defaults": []
+        },
+        {
+          "export_name": "EmptyDescription",
+          "props_signature": "{ className, ...props }: React.ComponentProps<\"p\">",
+          "props_type": "React.ComponentProps<\"p\">",
+          "defaults": []
+        },
+        {
+          "export_name": "EmptyContent",
+          "props_signature": "{ className, ...props }: React.ComponentProps<\"div\">",
+          "props_type": "React.ComponentProps<\"div\">",
+          "defaults": []
+        }
+      ]
+    },
+    {
+      "name": "Avatar",
+      "slug": "avatar",
+      "category": "display-media",
+      "description": "Avatar component for user profiles.",
+      "docs_url": "https://ui.shadcn.com/docs/components/avatar",
+      "local_file": "src/components/ui/avatar.tsx",
+      "local_status": "present",
+      "exports": [
+        {
+          "export_name": "Avatar",
+          "props_signature": "{\n  className,\n  size = \"default\",\n  ...props\n}: React.ComponentProps<typeof AvatarPrimitive.Root> & {\n  size?: \"default\" | \"sm\" | \"lg\"\n}",
+          "props_type": "React.ComponentProps<typeof AvatarPrimitive.Root> & {\n  size?: \"default\" | \"sm\" | \"lg\"\n}",
+          "defaults": [
+            {
+              "name": "size",
+              "default": "\"default\""
+            }
+          ]
+        },
+        {
+          "export_name": "AvatarImage",
+          "props_signature": "{\n  className,\n  ...props\n}: React.ComponentProps<typeof AvatarPrimitive.Image>",
+          "props_type": "React.ComponentProps<typeof AvatarPrimitive.Image>",
+          "defaults": []
+        },
+        {
+          "export_name": "AvatarFallback",
+          "props_signature": "{\n  className,\n  ...props\n}: React.ComponentProps<typeof AvatarPrimitive.Fallback>",
+          "props_type": "React.ComponentProps<typeof AvatarPrimitive.Fallback>",
+          "defaults": []
+        },
+        {
+          "export_name": "AvatarBadge",
+          "props_signature": "{ className, ...props }: React.ComponentProps<\"span\">",
+          "props_type": "React.ComponentProps<\"span\">",
+          "defaults": []
+        },
+        {
+          "export_name": "AvatarGroup",
+          "props_signature": "{ className, ...props }: React.ComponentProps<\"div\">",
+          "props_type": "React.ComponentProps<\"div\">",
+          "defaults": []
+        },
+        {
+          "export_name": "AvatarGroupCount",
+          "props_signature": "{\n  className,\n  ...props\n}: React.ComponentProps<\"div\">",
+          "props_type": "React.ComponentProps<\"div\">",
+          "defaults": []
+        }
+      ]
+    },
+    {
+      "name": "Card",
+      "slug": "card",
+      "category": "display-media",
+      "description": "Card container component.",
+      "docs_url": "https://ui.shadcn.com/docs/components/card",
+      "local_file": "src/components/ui/card.tsx",
+      "local_status": "present",
+      "exports": [
+        {
+          "export_name": "Card",
+          "props_signature": "{\n  className,\n  size = \"default\",\n  ...props\n}: React.ComponentProps<\"div\"> & { size?: \"default\" | \"sm\" }",
+          "props_type": "React.ComponentProps<\"div\"> & { size?: \"default\" | \"sm\" }",
+          "defaults": [
+            {
+              "name": "size",
+              "default": "\"default\""
+            }
+          ]
+        },
+        {
+          "export_name": "CardHeader",
+          "props_signature": "{ className, ...props }: React.ComponentProps<\"div\">",
+          "props_type": "React.ComponentProps<\"div\">",
+          "defaults": []
+        },
+        {
+          "export_name": "CardTitle",
+          "props_signature": "{ className, ...props }: React.ComponentProps<\"div\">",
+          "props_type": "React.ComponentProps<\"div\">",
+          "defaults": []
+        },
+        {
+          "export_name": "CardDescription",
+          "props_signature": "{ className, ...props }: React.ComponentProps<\"div\">",
+          "props_type": "React.ComponentProps<\"div\">",
+          "defaults": []
+        },
+        {
+          "export_name": "CardAction",
+          "props_signature": "{ className, ...props }: React.ComponentProps<\"div\">",
+          "props_type": "React.ComponentProps<\"div\">",
+          "defaults": []
+        },
+        {
+          "export_name": "CardContent",
+          "props_signature": "{ className, ...props }: React.ComponentProps<\"div\">",
+          "props_type": "React.ComponentProps<\"div\">",
+          "defaults": []
+        },
+        {
+          "export_name": "CardFooter",
+          "props_signature": "{ className, ...props }: React.ComponentProps<\"div\">",
+          "props_type": "React.ComponentProps<\"div\">",
+          "defaults": []
+        }
+      ]
+    },
+    {
+      "name": "Table",
+      "slug": "table",
+      "category": "display-media",
+      "description": "Table component for displaying data.",
+      "docs_url": "https://ui.shadcn.com/docs/components/table",
+      "local_file": "src/components/ui/table.tsx",
+      "local_status": "present",
+      "exports": [
+        {
+          "export_name": "Table",
+          "props_signature": "{ className, ...props }: React.ComponentProps<\"table\">",
+          "props_type": "React.ComponentProps<\"table\">",
+          "defaults": []
+        },
+        {
+          "export_name": "TableHeader",
+          "props_signature": "{ className, ...props }: React.ComponentProps<\"thead\">",
+          "props_type": "React.ComponentProps<\"thead\">",
+          "defaults": []
+        },
+        {
+          "export_name": "TableBody",
+          "props_signature": "{ className, ...props }: React.ComponentProps<\"tbody\">",
+          "props_type": "React.ComponentProps<\"tbody\">",
+          "defaults": []
+        },
+        {
+          "export_name": "TableFooter",
+          "props_signature": "{ className, ...props }: React.ComponentProps<\"tfoot\">",
+          "props_type": "React.ComponentProps<\"tfoot\">",
+          "defaults": []
+        },
+        {
+          "export_name": "TableRow",
+          "props_signature": "{ className, ...props }: React.ComponentProps<\"tr\">",
+          "props_type": "React.ComponentProps<\"tr\">",
+          "defaults": []
+        },
+        {
+          "export_name": "TableHead",
+          "props_signature": "{ className, ...props }: React.ComponentProps<\"th\">",
+          "props_type": "React.ComponentProps<\"th\">",
+          "defaults": []
+        },
+        {
+          "export_name": "TableCell",
+          "props_signature": "{ className, ...props }: React.ComponentProps<\"td\">",
+          "props_type": "React.ComponentProps<\"td\">",
+          "defaults": []
+        },
+        {
+          "export_name": "TableCaption",
+          "props_signature": "{\n  className,\n  ...props\n}: React.ComponentProps<\"caption\">",
+          "props_type": "React.ComponentProps<\"caption\">",
+          "defaults": []
+        }
+      ]
+    },
+    {
+      "name": "Data Table",
+      "slug": "data-table",
+      "category": "display-media",
+      "description": "Advanced data table with sorting, filtering, and pagination.",
+      "docs_url": "https://ui.shadcn.com/docs/components/data-table",
+      "local_file": null,
+      "local_status": "missing",
+      "exports": []
+    },
+    {
+      "name": "Chart",
+      "slug": "chart",
+      "category": "display-media",
+      "description": "Chart components using Recharts.",
+      "docs_url": "https://ui.shadcn.com/docs/components/chart",
+      "local_file": "src/components/ui/chart.tsx",
+      "local_status": "present",
+      "exports": [
+        {
+          "export_name": "ChartContainer",
+          "props_signature": "{\n  id,\n  className,\n  children,\n  config,\n  initialDimension = INITIAL_DIMENSION,\n  ...props\n}: React.ComponentProps<\"div\"> & {\n  config: ChartConfig\n  children: React.ComponentProps<\n    typeof RechartsPrimitive.ResponsiveContainer\n  >[\"children\"]\n  initialDimension?: {\n    width: number\n    height: number\n  }\n}",
+          "props_type": "React.ComponentProps<\"div\"> & {\n  config: ChartConfig\n  children: React.ComponentProps<\n    typeof RechartsPrimitive.ResponsiveContainer\n  >[\"children\"]\n  initialDimension?: {\n    width: number\n    height: number\n  }\n}",
+          "defaults": [
+            {
+              "name": "initialDimension",
+              "default": "INITIAL_DIMENSION"
+            }
+          ]
+        },
+        {
+          "export_name": "ChartTooltipContent",
+          "props_signature": "{\n  active,\n  payload,\n  className,\n  indicator = \"dot\",\n  hideLabel = false,\n  hideIndicator = false,\n  label,\n  labelFormatter,\n  labelClassName,\n  formatter,\n  color,\n  nameKey,\n  labelKey,\n}: React.ComponentProps<typeof RechartsPrimitive.Tooltip> &\n  React.ComponentProps<\"div\"> & {\n    hideLabel?: boolean\n    hideIndicator?: boolean\n    indicator?: \"line\" | \"dot\" | \"dashed\"\n    nameKey?: string\n    labelKey?: string\n  } & Omit<\n    RechartsPrimitive.DefaultTooltipContentProps<\n      TooltipValueType,\n      TooltipNameType\n    >,\n    \"accessibilityLayer\"\n  >",
+          "props_type": "React.ComponentProps<typeof RechartsPrimitive.Tooltip> &\n  React.ComponentProps<\"div\"> & {\n    hideLabel?: boolean\n    hideIndicator?: boolean\n    indicator?: \"line\" | \"dot\" | \"dashed\"\n    nameKey?: string\n    labelKey?: string\n  } & Omit<\n    RechartsPrimitive.DefaultTooltipContentProps<\n      TooltipValueType,\n      TooltipNameType\n    >,\n    \"accessibilityLayer\"\n  >",
+          "defaults": [
+            {
+              "name": "indicator",
+              "default": "\"dot\""
+            },
+            {
+              "name": "hideLabel",
+              "default": "false"
+            },
+            {
+              "name": "hideIndicator",
+              "default": "false"
+            }
+          ]
+        },
+        {
+          "export_name": "ChartLegendContent",
+          "props_signature": "{\n  className,\n  hideIcon = false,\n  payload,\n  verticalAlign = \"bottom\",\n  nameKey,\n}: React.ComponentProps<\"div\"> & {\n  hideIcon?: boolean\n  nameKey?: string\n} & RechartsPrimitive.DefaultLegendContentProps",
+          "props_type": "React.ComponentProps<\"div\"> & {\n  hideIcon?: boolean\n  nameKey?: string\n} & RechartsPrimitive.DefaultLegendContentProps",
+          "defaults": [
+            {
+              "name": "hideIcon",
+              "default": "false"
+            },
+            {
+              "name": "verticalAlign",
+              "default": "\"bottom\""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Carousel",
+      "slug": "carousel",
+      "category": "display-media",
+      "description": "Carousel component using Embla Carousel.",
+      "docs_url": "https://ui.shadcn.com/docs/components/carousel",
+      "local_file": "src/components/ui/carousel.tsx",
+      "local_status": "present",
+      "exports": [
+        {
+          "export_name": "Carousel",
+          "props_signature": "{\n  orientation = \"horizontal\",\n  opts,\n  setApi,\n  plugins,\n  className,\n  children,\n  ...props\n}: React.ComponentProps<\"div\"> & CarouselProps",
+          "props_type": "React.ComponentProps<\"div\"> & CarouselProps",
+          "defaults": [
+            {
+              "name": "orientation",
+              "default": "\"horizontal\""
+            }
+          ]
+        },
+        {
+          "export_name": "CarouselContent",
+          "props_signature": "{ className, ...props }: React.ComponentProps<\"div\">",
+          "props_type": "React.ComponentProps<\"div\">",
+          "defaults": []
+        },
+        {
+          "export_name": "CarouselItem",
+          "props_signature": "{ className, ...props }: React.ComponentProps<\"div\">",
+          "props_type": "React.ComponentProps<\"div\">",
+          "defaults": []
+        },
+        {
+          "export_name": "CarouselPrevious",
+          "props_signature": "{\n  className,\n  variant = \"outline\",\n  size = \"icon-sm\",\n  ...props\n}: React.ComponentProps<typeof Button>",
+          "props_type": "React.ComponentProps<typeof Button>",
+          "defaults": [
+            {
+              "name": "variant",
+              "default": "\"outline\""
+            },
+            {
+              "name": "size",
+              "default": "\"icon-sm\""
+            }
+          ]
+        },
+        {
+          "export_name": "CarouselNext",
+          "props_signature": "{\n  className,\n  variant = \"outline\",\n  size = \"icon-sm\",\n  ...props\n}: React.ComponentProps<typeof Button>",
+          "props_type": "React.ComponentProps<typeof Button>",
+          "defaults": [
+            {
+              "name": "variant",
+              "default": "\"outline\""
+            },
+            {
+              "name": "size",
+              "default": "\"icon-sm\""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Aspect Ratio",
+      "slug": "aspect-ratio",
+      "category": "display-media",
+      "description": "Container that maintains aspect ratio.",
+      "docs_url": "https://ui.shadcn.com/docs/components/aspect-ratio",
+      "local_file": "src/components/ui/aspect-ratio.tsx",
+      "local_status": "present",
+      "exports": [
+        {
+          "export_name": "AspectRatio",
+          "props_signature": "{\n  ...props\n}: React.ComponentProps<typeof AspectRatioPrimitive.Root>",
+          "props_type": "React.ComponentProps<typeof AspectRatioPrimitive.Root>",
+          "defaults": []
+        }
+      ]
+    },
+    {
+      "name": "Typography",
+      "slug": "typography",
+      "category": "display-media",
+      "description": "Typography styles and components.",
+      "docs_url": "https://ui.shadcn.com/docs/components/typography",
+      "local_file": null,
+      "local_status": "missing",
+      "exports": []
+    },
+    {
+      "name": "Item",
+      "slug": "item",
+      "category": "display-media",
+      "description": "Generic item component for lists and menus.",
+      "docs_url": "https://ui.shadcn.com/docs/components/item",
+      "local_file": "src/components/ui/item.tsx",
+      "local_status": "present",
+      "exports": [
+        {
+          "export_name": "ItemGroup",
+          "props_signature": "{ className, ...props }: React.ComponentProps<\"div\">",
+          "props_type": "React.ComponentProps<\"div\">",
+          "defaults": []
+        },
+        {
+          "export_name": "ItemSeparator",
+          "props_signature": "{\n  className,\n  ...props\n}: React.ComponentProps<typeof Separator>",
+          "props_type": "React.ComponentProps<typeof Separator>",
+          "defaults": []
+        },
+        {
+          "export_name": "Item",
+          "props_signature": "{\n  className,\n  variant = \"default\",\n  size = \"default\",\n  asChild = false,\n  ...props\n}: React.ComponentProps<\"div\"> &\n  VariantProps<typeof itemVariants> & { asChild?: boolean }",
+          "props_type": "React.ComponentProps<\"div\"> &\n  VariantProps<typeof itemVariants> & { asChild?: boolean }",
+          "defaults": [
+            {
+              "name": "variant",
+              "default": "\"default\""
+            },
+            {
+              "name": "size",
+              "default": "\"default\""
+            },
+            {
+              "name": "asChild",
+              "default": "false"
+            }
+          ]
+        },
+        {
+          "export_name": "ItemMedia",
+          "props_signature": "{\n  className,\n  variant = \"default\",\n  ...props\n}: React.ComponentProps<\"div\"> & VariantProps<typeof itemMediaVariants>",
+          "props_type": "React.ComponentProps<\"div\"> & VariantProps<typeof itemMediaVariants>",
+          "defaults": [
+            {
+              "name": "variant",
+              "default": "\"default\""
+            }
+          ]
+        },
+        {
+          "export_name": "ItemContent",
+          "props_signature": "{ className, ...props }: React.ComponentProps<\"div\">",
+          "props_type": "React.ComponentProps<\"div\">",
+          "defaults": []
+        },
+        {
+          "export_name": "ItemTitle",
+          "props_signature": "{ className, ...props }: React.ComponentProps<\"div\">",
+          "props_type": "React.ComponentProps<\"div\">",
+          "defaults": []
+        },
+        {
+          "export_name": "ItemDescription",
+          "props_signature": "{ className, ...props }: React.ComponentProps<\"p\">",
+          "props_type": "React.ComponentProps<\"p\">",
+          "defaults": []
+        },
+        {
+          "export_name": "ItemActions",
+          "props_signature": "{ className, ...props }: React.ComponentProps<\"div\">",
+          "props_type": "React.ComponentProps<\"div\">",
+          "defaults": []
+        },
+        {
+          "export_name": "ItemHeader",
+          "props_signature": "{ className, ...props }: React.ComponentProps<\"div\">",
+          "props_type": "React.ComponentProps<\"div\">",
+          "defaults": []
+        },
+        {
+          "export_name": "ItemFooter",
+          "props_signature": "{ className, ...props }: React.ComponentProps<\"div\">",
+          "props_type": "React.ComponentProps<\"div\">",
+          "defaults": []
+        }
+      ]
+    },
+    {
+      "name": "Kbd",
+      "slug": "kbd",
+      "category": "display-media",
+      "description": "Keyboard shortcut display component.",
+      "docs_url": "https://ui.shadcn.com/docs/components/kbd",
+      "local_file": "src/components/ui/kbd.tsx",
+      "local_status": "present",
+      "exports": [
+        {
+          "export_name": "Kbd",
+          "props_signature": "{ className, ...props }: React.ComponentProps<\"kbd\">",
+          "props_type": "React.ComponentProps<\"kbd\">",
+          "defaults": []
+        },
+        {
+          "export_name": "KbdGroup",
+          "props_signature": "{ className, ...props }: React.ComponentProps<\"div\">",
+          "props_type": "React.ComponentProps<\"div\">",
+          "defaults": []
+        }
+      ]
+    },
+    {
+      "name": "Collapsible",
+      "slug": "collapsible",
+      "category": "utilities-interaction",
+      "description": "Collapsible container component.",
+      "docs_url": "https://ui.shadcn.com/docs/components/collapsible",
+      "local_file": "src/components/ui/collapsible.tsx",
+      "local_status": "present",
+      "exports": [
+        {
+          "export_name": "Collapsible",
+          "props_signature": "{\n  ...props\n}: React.ComponentProps<typeof CollapsiblePrimitive.Root>",
+          "props_type": "React.ComponentProps<typeof CollapsiblePrimitive.Root>",
+          "defaults": []
+        },
+        {
+          "export_name": "CollapsibleTrigger",
+          "props_signature": "{\n  ...props\n}: React.ComponentProps<typeof CollapsiblePrimitive.CollapsibleTrigger>",
+          "props_type": "React.ComponentProps<typeof CollapsiblePrimitive.CollapsibleTrigger>",
+          "defaults": []
+        },
+        {
+          "export_name": "CollapsibleContent",
+          "props_signature": "{\n  ...props\n}: React.ComponentProps<typeof CollapsiblePrimitive.CollapsibleContent>",
+          "props_type": "React.ComponentProps<typeof CollapsiblePrimitive.CollapsibleContent>",
+          "defaults": []
+        }
+      ]
+    },
+    {
+      "name": "Toggle",
+      "slug": "toggle",
+      "category": "utilities-interaction",
+      "description": "Toggle button component.",
+      "docs_url": "https://ui.shadcn.com/docs/components/toggle",
+      "local_file": "src/components/ui/toggle.tsx",
+      "local_status": "present",
+      "exports": [
+        {
+          "export_name": "Toggle",
+          "props_signature": "{\n  className,\n  variant = \"default\",\n  size = \"default\",\n  ...props\n}: React.ComponentProps<typeof TogglePrimitive.Root> &\n  VariantProps<typeof toggleVariants>",
+          "props_type": "React.ComponentProps<typeof TogglePrimitive.Root> &\n  VariantProps<typeof toggleVariants>",
+          "defaults": [
+            {
+              "name": "variant",
+              "default": "\"default\""
+            },
+            {
+              "name": "size",
+              "default": "\"default\""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Toggle Group",
+      "slug": "toggle-group",
+      "category": "utilities-interaction",
+      "description": "Group of toggle buttons.",
+      "docs_url": "https://ui.shadcn.com/docs/components/toggle-group",
+      "local_file": "src/components/ui/toggle-group.tsx",
+      "local_status": "present",
+      "exports": [
+        {
+          "export_name": "ToggleGroup",
+          "props_signature": "{\n  className,\n  variant,\n  size,\n  spacing = 0,\n  orientation = \"horizontal\",\n  children,\n  ...props\n}: React.ComponentProps<typeof ToggleGroupPrimitive.Root> &\n  VariantProps<typeof toggleVariants> & {\n    spacing?: number\n    orientation?: \"horizontal\" | \"vertical\"\n  }",
+          "props_type": "React.ComponentProps<typeof ToggleGroupPrimitive.Root> &\n  VariantProps<typeof toggleVariants> & {\n    spacing?: number\n    orientation?: \"horizontal\" | \"vertical\"\n  }",
+          "defaults": [
+            {
+              "name": "spacing",
+              "default": "0"
+            },
+            {
+              "name": "orientation",
+              "default": "\"horizontal\""
+            }
+          ]
+        },
+        {
+          "export_name": "ToggleGroupItem",
+          "props_signature": "{\n  className,\n  children,\n  variant = \"default\",\n  size = \"default\",\n  ...props\n}: React.ComponentProps<typeof ToggleGroupPrimitive.Item> &\n  VariantProps<typeof toggleVariants>",
+          "props_type": "React.ComponentProps<typeof ToggleGroupPrimitive.Item> &\n  VariantProps<typeof toggleVariants>",
+          "defaults": [
+            {
+              "name": "variant",
+              "default": "\"default\""
+            },
+            {
+              "name": "size",
+              "default": "\"default\""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Direction",
+      "slug": "direction",
+      "category": "utilities-interaction",
+      "description": "RTL and direction helper component.",
+      "docs_url": "https://ui.shadcn.com/docs/components/direction",
+      "local_file": "src/components/ui/direction.tsx",
+      "local_status": "present",
+      "exports": [
+        {
+          "export_name": "DirectionProvider",
+          "props_signature": "{\n  dir,\n  direction,\n  children,\n}: React.ComponentProps<typeof Direction.DirectionProvider> & {\n  direction?: React.ComponentProps<typeof Direction.DirectionProvider>[\"dir\"]\n}",
+          "props_type": "React.ComponentProps<typeof Direction.DirectionProvider> & {\n  direction?: React.ComponentProps<typeof Direction.DirectionProvider>[\"dir\"]\n}",
+          "defaults": []
+        }
+      ]
+    }
+  ]
+}

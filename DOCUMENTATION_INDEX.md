@@ -96,6 +96,61 @@ Contains:
 
 ---
 
+### 6. **docs/ai/shadcn-components-reference.md**
+**AI-oriented shadcn/ui component reference**
+
+Contains:
+- ✅ Official shadcn/ui component index
+- ✅ Official docs URL per component
+- ✅ Short purpose summary per component
+- ✅ Mapping from official component to local `src/components/ui/*`
+- ✅ Missing-vs-present coverage status for this repo
+- ✅ Retrieval guidance for future AI usage
+
+**Best for:** AI context loading, RAG indexing, component lookup
+
+---
+
+### 7. **docs/ai/shadcn-components-reference.json**
+**Machine-readable shadcn/ui component corpus**
+
+Contains:
+- ✅ Structured component metadata
+- ✅ Categories, slugs, summaries, docs URLs
+- ✅ Local file paths and availability status
+- ✅ Current project shadcn config context
+
+**Best for:** AI ingestion, search, automation, retrieval pipelines
+
+---
+
+### 8. **docs/ai/shadcn-components-api.md**
+**shadcn/ui descriptions and local props reference**
+
+Contains:
+- ✅ Official component description per shadcn/ui component
+- ✅ Exported local subcomponents per file
+- ✅ Extracted prop types from the local source
+- ✅ Default prop values when declared in function parameters
+- ✅ Mapping from docs entry to local implementation
+
+**Best for:** Giving AI direct usage context for component descriptions and props
+
+---
+
+### 9. **docs/ai/shadcn-components-api.json**
+**Machine-readable shadcn/ui API corpus**
+
+Contains:
+- ✅ Structured descriptions for official components
+- ✅ Local export names and prop signatures
+- ✅ Local prop types extracted from `src/components/ui/*`
+- ✅ Default values captured from destructured parameters
+
+**Best for:** RAG ingestion, code assistants, automated component lookup
+
+---
+
 ## 🎯 How to Use This Documentation
 
 ### For New Team Members
