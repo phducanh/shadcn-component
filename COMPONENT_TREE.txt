@@ -1,0 +1,138 @@
+╔════════════════════════════════════════════════════════════════════════════╗
+║                   SHADCN-PROJECT COMPONENT ARCHITECTURE                    ║
+║                           (55 UI Components)                               ║
+╚════════════════════════════════════════════════════════════════════════════╝
+
+┌─ ENTRY POINT ─────────────────────────────────────────────────────────────┐
+│                                                                            │
+│  main.tsx                                                                  │
+│    └─ App.tsx                                                              │
+│       └─ AppProviders (ThemeProvider + TooltipProvider)                   │
+│          └─ ShadcnShowcase (Single Main Component)                        │
+│                                                                            │
+└────────────────────────────────────────────────────────────────────────────┘
+
+
+┌─ COMPONENT LIBRARY (src/components/ui/) ──────────────────────────────────┐
+│                          55 Components Total                               │
+│                                                                            │
+│  ┌─ FORM & INPUT (14) ─────────────────────────────────────────────────┐ │
+│  │ • input.tsx              • checkbox.tsx         • slider.tsx         │ │
+│  │ • textarea.tsx           • radio-group.tsx      • input-otp.tsx      │ │
+│  │ • select.tsx             • switch.tsx           • input-group.tsx    │ │
+│  │ • native-select.tsx      • calendar.tsx         • field.tsx          │ │
+│  │ • label.tsx              • combobox.tsx                              │ │
+│  └─────────────────────────────────────────────────────────────────────┘ │
+│                                                                            │
+│  ┌─ LAYOUT & CONTAINER (12) ──────────────────────────────────────────┐ │
+│  │ • card.tsx               • tabs.tsx              • item.tsx           │ │
+│  │ • sheet.tsx              • accordion.tsx         • separator.tsx      │ │
+│  │ • drawer.tsx             • collapsible.tsx       • aspect-ratio.tsx   │ │
+│  │ • sidebar.tsx            • resizable.tsx         • scroll-area.tsx    │ │
+│  └─────────────────────────────────────────────────────────────────────┘ │
+│                                                                            │
+│  ┌─ DIALOGS & MODALS (3) ─────────────────────────────────────────────┐ │
+│  │ • dialog.tsx             • popover.tsx                                │ │
+│  │ • alert-dialog.tsx                                                    │ │
+│  └─────────────────────────────────────────────────────────────────────┘ │
+│                                                                            │
+│  ┌─ NAVIGATION (6) ───────────────────────────────────────────────────┐ │
+│  │ • button.tsx             • breadcrumb.tsx        • dropdown-menu.tsx │ │
+│  │ • button-group.tsx       • navigation-menu.tsx                       │ │
+│  │ • menubar.tsx                                                         │ │
+│  └─────────────────────────────────────────────────────────────────────┘ │
+│                                                                            │
+│  ┌─ DATA DISPLAY (8) ─────────────────────────────────────────────────┐ │
+│  │ • badge.tsx              • table.tsx              • skeleton.tsx      │ │
+│  │ • avatar.tsx             • pagination.tsx         • empty.tsx         │ │
+│  │ • progress.tsx           • kbd.tsx                                    │ │
+│  └─────────────────────────────────────────────────────────────────────┘ │
+│                                                                            │
+│  ┌─ FEEDBACK (3) ──────────────────────────────────────────────────────┐ │
+│  │ • alert.tsx              • spinner.tsx                                │ │
+│  │ • sonner.tsx (Toast Provider)                                         │ │
+│  └─────────────────────────────────────────────────────────────────────┘ │
+│                                                                            │
+│  ┌─ UTILITY & INTERACTIVE (9) ────────────────────────────────────────┐ │
+│  │ • tooltip.tsx            • hover-card.tsx        • carousel.tsx      │ │
+│  │ • command.tsx            • toggle.tsx            • chart.tsx         │ │
+│  │ • context-menu.tsx       • toggle-group.tsx      • direction.tsx     │ │
+│  └─────────────────────────────────────────────────────────────────────┘ │
+│                                                                            │
+└────────────────────────────────────────────────────────────────────────────┘
+
+
+┌─ HOOKS CUSTOM (src/hooks/) ───────────────────────────────────────────────┐
+│                                                                            │
+│  useIsMobile()                                                             │
+│  └─ Detects mobile breakpoint (768px)                                    │
+│     Uses window.matchMedia() for responsive layouts                      │
+│                                                                            │
+└────────────────────────────────────────────────────────────────────────────┘
+
+
+┌─ UTILITIES (src/lib/) ────────────────────────────────────────────────────┐
+│                                                                            │
+│  cn()                                                                      │
+│  └─ Merges Tailwind CSS classes safely                                   │
+│     Combines clsx + tailwind-merge                                       │
+│                                                                            │
+└────────────────────────────────────────────────────────────────────────────┘
+
+
+┌─ STORYBOOK STORIES (src/stories/) ────────────────────────────────────────┐
+│                                                                            │
+│  components.stories.tsx (35.6KB)                                           │
+│  └─ Interactive showcase of all 55 components                            │
+│     Demonstrates variants, states, and usage patterns                    │
+│                                                                            │
+│  showcase-combinations.stories.tsx                                        │
+│  └─ Real-world component combinations                                    │
+│                                                                            │
+└────────────────────────────────────────────────────────────────────────────┘
+
+
+┌─ PROVIDERS & CONTEXT ─────────────────────────────────────────────────────┐
+│                                                                            │
+│  ThemeProvider (from next-themes)                                          │
+│  └─ Manages light/dark theme with class-based approach                   │
+│     Default: light mode, no system preference                            │
+│                                                                            │
+│  TooltipProvider (from @radix-ui/tooltip)                                 │
+│  └─ Global context for tooltip components                                │
+│                                                                            │
+└────────────────────────────────────────────────────────────────────────────┘
+
+
+┌─ STYLING SYSTEM ──────────────────────────────────────────────────────────┐
+│                                                                            │
+│  Tailwind CSS v4 (with @tailwindcss/vite plugin)                          │
+│  └─ Modern utility-first CSS framework                                   │
+│                                                                            │
+│  CSS Variables (in index.css)                                             │
+│  └─ oklch() color space for perceptually uniform colors                  │
+│     Custom design tokens for light/dark themes                           │
+│                                                                            │
+│  next-themes                                                              │
+│  └─ Theme management library                                             │
+│     Class-based theming strategy                                         │
+│                                                                            │
+└────────────────────────────────────────────────────────────────────────────┘
+
+
+╔════════════════════════════════════════════════════════════════════════════╗
+║                           KEY STATISTICS                                   ║
+╠════════════════════════════════════════════════════════════════════════════╣
+║                                                                            ║
+║  📦 Total Components:        55 UI components                              ║
+║  📂 Folder Structure:        Well-organized by type                        ║
+║  🎯 Routes:                  0 (Single page app)                           ║
+║  💼 Business Logic:          0 (Pure UI showcase)                          ║
+║  🪝 Custom Hooks:           1 (useIsMobile)                               ║
+║  🛠️  Utilities:              1 (cn() function)                             ║
+║  📚 Storybook Stories:       2 story files                                 ║
+║  🎨 Theme System:            Light/Dark modes                              ║
+║  ⚙️  Build Tool:             Vite                                          ║
+║  📦 Package Manager:         npm                                           ║
+║                                                                            ║
+╚════════════════════════════════════════════════════════════════════════════╝
